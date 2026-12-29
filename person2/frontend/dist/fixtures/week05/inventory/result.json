@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "source": "fixture",
+  "analysis_id": "inventory",
+  "documents": {
+    "original": {
+      "name": "original.docx",
+      "sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+    },
+    "modified": {
+      "name": "table.docx",
+      "sha256": "304911f6f789bdd90a700a8f9c6145ec80185ab9012c92b4ddfe55a7ebb405c8"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-001",
+      "original": {
+        "url": "./original-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "modified": {
+        "url": "./modified-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "1644b63a4d1d1e05764f5ebde922d7f5c65a9beb42cd86301cb6686ff255ec80"
+      },
+      "difference": null
+    }
+  ],
+  "changes": [
+    {
+      "id": "inventory-001",
+      "type": "table_cell_edit",
+      "title": "Số lượng đã giao",
+      "before": "12",
+      "after": "10",
+      "regions": [
+        {
+          "side": "original",
+          "page_id": "page-001",
+          "x": 0.6127833946078431,
+          "y": 0.2719134706439394,
+          "width": 0.24444699754901955,
+          "height": 0.02367424242424243
+        },
+        {
+          "side": "modified",
+          "page_id": "page-001",
+          "x": 0.6127833946078431,
+          "y": 0.2719134706439394,
+          "width": 0.24444699754901955,
+          "height": 0.02367424242424243
+        }
+      ]
+    }
+  ]
+}

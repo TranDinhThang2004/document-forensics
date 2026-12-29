@@ -1,0 +1,16 @@
+{
+  "policy_version": "1.0.0",
+  "severity_thresholds": {"medium": 25, "high": 50},
+  "review_threshold": 25,
+  "features": {
+    "text_events": {"weight":14,"cap":3,"label":"Thay đổi văn bản","reason":"Đo phạm vi chữ thay đổi. Chỉnh sửa thông thường cũng tạo tín hiệu này."},
+    "sensitive_text_events": {"weight":18,"cap":2,"label":"Thay đổi số hoặc phủ định","reason":"Số và phủ định có thể ảnh hưởng điều khoản, nên cần đọc ngữ cảnh."},
+    "table_events": {"weight":10,"cap":2,"label":"Thay đổi ô bảng","reason":"Ô bảng có thể chứa số liệu hoặc trạng thái đối chiếu cần rà lại."},
+    "format_events": {"weight":6,"cap":2,"label":"Thay đổi định dạng","reason":"Định dạng đổi cách trình bày và đôi khi ảnh hưởng khả năng đọc."},
+    "structure_events": {"weight":18,"cap":2,"label":"Thay đổi cấu trúc DOCX","reason":"Story, section hoặc part đổi cần đối chiếu với phiên bản nguồn."},
+    "image_media_events": {"weight":15,"cap":1,"label":"Thay đổi nội dung ảnh","reason":"Bytes ảnh thay đổi có thể tác động đến hình ảnh dùng để đối chiếu."},
+    "image_layout_events": {"weight":3,"cap":2,"label":"Thay đổi kích thước ảnh","reason":"Kích thước hiển thị có thể đổi khi dàn trang."},
+    "multi_family_count": {"weight":8,"cap":3,"label":"Thay đổi qua nhiều nhóm","reason":"Rà nhiều nhóm nội dung khi cùng xuất hiện trong một cặp."},
+    "change_density": {"weight":8,"cap":0.4,"label":"Mật độ thay đổi","reason":"Tính số sự kiện hỗ trợ trên số đoạn thân tài liệu gốc."}
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "scope": "held_out_synthetic_templates",
+  "label_order": [
+    "LOW",
+    "MEDIUM",
+    "HIGH"
+  ],
+  "seed": 63,
+  "dataset_sha256": "b927a477c0e3e5c86f88ed7d039edb425f3950ac55283cf06fadedc2ce3759d2",
+  "model_config_sha256": "ad220123d7b00a8ec8fa9ac7039e0dc361f8a2791998445270b0c76e648b4450",
+  "counts_by_split": {
+    "train": 360,
+    "validation": 120,
+    "test": 120
+  },
+  "test_support_by_language": {
+    "vi": 60,
+    "en": 60
+  },
+  "test_templates": [
+    "en-course-record",
+    "en-freight-invoice",
+    "vi-stock-report",
+    "vi-water-report"
+  ],
+  "validation_selection": {
+    "baseline_macro_f1": 0.726138864803575,
+    "high_max": 0.7531559467315674,
+    "low_min": 0.9380059242248535,
+    "classifier_macro_f1": 0.6955566133648325,
+    "logistic_c": 0.1
+  },
+  "test_metrics": {
+    "cosine_threshold": {
+      "accuracy": 0.48333333333333334,
+      "macro_precision": 0.5227743271221532,
+      "macro_recall": 0.4833333333333334,
+      "macro_f1": 0.4947560419516644,
+      "by_label": {
+        "LOW": {
+          "precision": 0.7857142857142857,
+          "recall": 0.55,
+          "f1-score": 0.6470588235294118,
+          "support": 40.0
+        },
+        "MEDIUM": {
+          "precision": 0.34782608695652173,
+          "recall": 0.4,
+          "f1-score": 0.37209302325581395,
+          "support": 40.0
+        },
+        "HIGH": {
+          "precision": 0.43478260869565216,
+          "recall": 0.5,
+          "f1-score": 0.46511627906976744,
+          "support": 40.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          22,
+          14,
+          4
+        ],
+        [
+          2,
+          16,
+          22
+        ],
+        [
+          4,
+          16,
+          20
+        ]
+      ],
+      "high_predicted_low": 4,
+      "low_predicted_high": 4
+    },
+    "context_logistic": {
+      "accuracy": 0.675,
+      "macro_precision": 0.6704545454545454,
+      "macro_recall": 0.6749999999999999,
+      "macro_f1": 0.6693121693121693,
+      "by_label": {
+        "LOW": {
+          "precision": 0.6363636363636364,
+          "recall": 0.7,
+          "f1-score": 0.6666666666666666,
+          "support": 40.0
+        },
+        "MEDIUM": {
+          "precision": 0.75,
+          "recall": 0.825,
+          "f1-score": 0.7857142857142857,
+          "support": 40.0
+        },
+        "HIGH": {
+          "precision": 0.625,
+          "recall": 0.5,
+          "f1-score": 0.5555555555555556,
+          "support": 40.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          28,
+          0,
+          12
+        ],
+        [
+          7,
+          33,
+          0
+        ],
+        [
+          9,
+          11,
+          20
+        ]
+      ],
+      "high_predicted_low": 9,
+      "low_predicted_high": 12
+    }
+  },
+  "encoder": {
+    "id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+    "assets": {
+      "model_quint8_avx2.onnx": "98a01d88b7de996cdea58c32ca71208c09968d143798814b2ea09d3439dc334f",
+      "tokenizer.json": "2c3387be76557bd40970cec13153b3bbf80407865484b209e655e5e4729076b8"
+    }
+  },
+  "requested_device": "cpu",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "unique_encoded_texts": 1074,
+  "elapsed_embedding_seconds": 4.891461999999592,
+  "elapsed_total_seconds": 10.592813700000988,
+  "process_rss_bytes": 612614144,
+  "process_peak_working_set_bytes": 612614144,
+  "environment": {
+    "python": "3.13.11",
+    "system": "Windows",
+    "onnxruntime": "1.23.2",
+    "numpy": "2.3.5",
+    "scikit-learn": "1.8.0",
+    "tokenizers": "0.22.2"
+  }
+}

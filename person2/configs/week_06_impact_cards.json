@@ -1,0 +1,105 @@
+{
+  "seed": 63,
+  "templates": [
+    {"id":"vi-service-contract","rules":[
+      {"label":"LOW","clause":"{value} vệ sinh quang học theo danh mục thiết bị.","before":"Bên cung cấp","after":["Đơn vị cung cấp","Nhà cung cấp","Bên cung ứng","Đơn vị thực hiện dịch vụ","Nhà thầu bảo trì"],"reason":"Cách gọi cùng bên cung cấp trong phạm vi hợp đồng này."},
+      {"label":"MEDIUM","clause":"Bản sao biên bản được lưu {value} để tiện tra cứu.","before":"trong thư mục dự án","after":["tại tủ hồ sơ","trong kho hồ sơ điện tử","kèm hồ sơ của tổ bảo trì","theo mã phòng học","cùng sổ công việc trong ngày"],"reason":"Đổi nơi hoặc cách lưu bản sao, giữ bản gốc và điều kiện thanh toán."},
+      {"label":"HIGH","clause":"Bên đặt dịch vụ thanh toán trong {value} kể từ ngày nghiệm thu.","before":"15 ngày","after":["5 ngày","30 ngày","90 ngày","15 giờ","3 tháng"],"reason":"Đổi thời hạn thanh toán của điều khoản hợp đồng."}
+    ]},
+    {"id":"vi-invoice","rules":[
+      {"label":"LOW","clause":"Phiếu kho VT-081 được dùng để {value} số lượng hàng nhập.","before":"đối chiếu","after":["kiểm tra lại","so khớp","đối soát","đối chiếu lại","kiểm tra đối chiếu"],"reason":"Thay cách diễn đạt hoạt động đối chiếu, giữ đối tượng và chứng từ."},
+      {"label":"MEDIUM","clause":"Kế toán gửi bản sao bảng kê qua {value} sau khi lập phiếu.","before":"email nội bộ","after":["hệ thống hồ sơ","hộp thư dùng chung","kênh của tổ kế toán","sổ bàn giao điện tử","cổng theo dõi chứng từ"],"reason":"Đổi kênh chuyển bản sao, giữ nghĩa vụ và giá trị thanh toán."},
+      {"label":"HIGH","clause":"Ngày đến hạn thanh toán là {value}.","before":"25/11/2026","after":["25/10/2026","05/11/2026","30/11/2026","25/12/2026","15/11/2027"],"reason":"Sửa ngày đáo hạn của chứng từ."}
+    ]},
+    {"id":"vi-water-report","rules":[
+      {"label":"LOW","clause":"Áp suất trung bình đo được là {value}.","before":"2,4 bar","after":["2,40 bar","2,400 bar","2,4000 bar","240 kPa","240.000 Pa"],"reason":"Các cách ghi thể hiện cùng giá trị áp suất theo quy ước số tiếng Việt."},
+      {"label":"MEDIUM","clause":"Tổ vận hành ghi điểm lấy mẫu vào {value} để tiện kiểm tra lại.","before":"sổ ca","after":["biểu mẫu hiện trường","bảng theo dõi điện tử","trang phụ lục của báo cáo","sổ của tuyến phía đông","hồ sơ quan trắc tháng"],"reason":"Đổi cách lưu vết vận hành, giữ kết quả đo."},
+      {"label":"HIGH","clause":"Ngưỡng áp suất tối thiểu được phê duyệt là {value}.","before":"2,4 bar","after":["1,4 bar","2,5 bar","2,0 bar","4,2 bar","24 bar"],"reason":"Đổi tiêu chí quyết định đạt yêu cầu áp suất."}
+    ]},
+    {"id":"vi-access-notice","rules":[
+      {"label":"LOW","clause":"Số niêm phong được {value} trong sổ bàn giao.","before":"ghi lại","after":["ghi nhận","ghi chép","lưu lại","điền","lưu giữ"],"reason":"Thay cách diễn đạt tác vụ ghi số niêm phong."},
+      {"label":"MEDIUM","clause":"Tổ trực nhắc ca sau qua {value} khi chuẩn bị khóa kho.","before":"sổ bàn giao","after":["điện thoại nội bộ","nhóm trực ca","phiếu nhắc tại bàn trực","màn hình điều hành","email cho người trực kế tiếp"],"reason":"Thay kênh thông tin nội bộ, quy định ra vào vẫn giữ nguyên."},
+      {"label":"HIGH","clause":"Khách {value}được vào kho ngoài giờ trực.","before":"không ","after":["","luôn ","vẫn ","mặc nhiên ","đương nhiên "],"reason":"Bỏ hoặc đảo phủ định trong quy định kiểm soát ra vào."}
+    ]},
+    {"id":"vi-academic-record","rules":[
+      {"label":"LOW","clause":"Kết quả thực hành được {value} theo mã học phần.","before":"lưu","after":["lưu lại","lưu trữ","lưu giữ","ghi lưu","ghi nhận để lưu"],"reason":"Đổi cách gọi cùng hành vi lưu kết quả."},
+      {"label":"MEDIUM","clause":"Thông báo đối chiếu điểm được chuyển qua {value} để sinh viên theo dõi.","before":"cổng học tập","after":["email của học phần","bảng tin bộ môn","mục thông báo của lớp","thư mục dành cho sinh viên","hệ thống hỗ trợ học vụ"],"reason":"Kênh nhận thông báo thay đổi, điều kiện hoàn thành giữ nguyên."},
+      {"label":"HIGH","clause":"Báo cáo thực hành {value} trước ngày khóa sổ.","before":"phải có xác nhận của giảng viên","after":["không cần xác nhận","chỉ cần xác nhận của sinh viên","có thể nộp bản chưa ký","được miễn bước xác nhận","chỉ cần ký tên nhóm trưởng"],"reason":"Thay điều kiện chính thức để được ghi nhận hoàn thành."}
+    ]},
+    {"id":"vi-equipment-form","rules":[
+      {"label":"LOW","clause":"Tổ trực kiểm tra {value} khi nhận lại thiết bị.","before":"danh mục phụ kiện","after":["danh sách phụ kiện","bảng kê phụ kiện","bản kê phụ kiện","mục kê các phụ kiện","danh sách các phụ kiện"],"reason":"Cùng danh mục đối chiếu đi kèm thiết bị."},
+      {"label":"MEDIUM","clause":"Ảnh tem kiểm định được lưu {value} sau buổi bàn giao.","before":"trong hồ sơ phòng","after":["kèm phiếu bàn giao điện tử","theo thư mục dùng chung","trong sổ ảnh kiểm định","cùng lịch mượn thiết bị","trong kho ảnh của tổ trực"],"reason":"Đổi vị trí bản lưu ảnh hỗ trợ."},
+      {"label":"HIGH","clause":"Tủ phụ kiện được bàn giao kèm {value} chìa dự phòng.","before":"02","after":["01","00","03","04","05"],"reason":"Thay số lượng vật bàn giao thực tế."}
+    ]},
+    {"id":"vi-procurement-contract","rules":[
+      {"label":"LOW","clause":"Phiếu đo kích thước phải {value} danh sách mã lô.","before":"đi kèm","after":["kèm theo","gửi kèm","đính kèm","được gửi cùng","được giao kèm"],"reason":"Giữ yêu cầu hai giấy tờ được gửi cùng."},
+      {"label":"MEDIUM","clause":"Danh sách theo dõi lịch xe được sắp xếp theo {value}.","before":"mã chuyến","after":["biển số xe","tổ phụ trách","kho nhận","khung giờ đến","nhóm thiết bị"],"reason":"Cách sắp xếp lịch theo dõi đổi, điều kiện giao hàng giữ nguyên."},
+      {"label":"HIGH","clause":"Phụ tùng được bảo hành {value} từ ngày bàn giao.","before":"24 tháng","after":["6 tháng","3 tháng","12 tháng","36 tháng","24 ngày"],"reason":"Đổi thời hạn bảo hành ràng buộc hai bên."}
+    ]},
+    {"id":"vi-utility-invoice","rules":[
+      {"label":"LOW","clause":"Đơn vị phụ trách gửi {value} vào cuối kỳ.","before":"giấy báo tiền điện","after":["thông báo tiền điện","phiếu báo tiền điện","thông báo phí điện","giấy thông báo tiền điện","phiếu thông báo tiền điện"],"reason":"Các cách gọi cùng loại giấy báo."},
+      {"label":"MEDIUM","clause":"Ảnh công tơ được lập chỉ mục theo {value} để rà soát.","before":"mã công tơ","after":["ngày kiểm tra","mã khu vực","mã phiếu đối chiếu","ca ghi nhận","tháng hạch toán"],"reason":"Chỉ đổi cách tra cứu ảnh bằng chứng, giữ phí phải trả."},
+      {"label":"HIGH","clause":"Phí kiểm định 180.000 đ {value}.","before":"đã gồm trong mục dịch vụ","after":["chưa gồm trong mục dịch vụ","được thu khi giao hóa đơn","được tính riêng ngoài phí dịch vụ","được hoàn lại sau thanh toán","được miễn trong kỳ này"],"reason":"Đổi cách tính khoản phí trong thanh toán."}
+    ]},
+    {"id":"vi-stock-report","rules":[
+      {"label":"LOW","clause":"Khu tạm có {value} lô chờ kiểm định.","before":"4","after":["04","004","bốn","4 (bốn)","4,0"],"reason":"Cùng số lượng bốn lô."},
+      {"label":"MEDIUM","clause":"Tổ kiểm kê tô nhãn mục chờ theo {value} để tiện lọc.","before":"màu vàng","after":["màu cam","mã chữ K","dấu sao","thẻ ưu tiên","viền đậm"],"reason":"Đổi tín hiệu vận hành để tìm dòng, trạng thái kiểm định không đổi."},
+      {"label":"HIGH","clause":"Khu tạm phải giữ hàng ở trạng thái {value}.","before":"chờ kiểm định","after":["đủ điều kiện xuất kho","được xuất trước","không cần kiểm định","đã kiểm định đạt","được trả thẳng cho nhà cung cấp"],"reason":"Thay trạng thái và quyền xử lý hàng."}
+    ]},
+    {"id":"vi-exam-notice","rules":[
+      {"label":"LOW","clause":"Ca bù thi thực hành bắt đầu lúc {value}.","before":"13:30","after":["13 giờ 30","13h30","13 giờ 30 phút","01:30 chiều","một giờ rưỡi chiều"],"reason":"Cùng thời điểm bắt đầu ca thi."},
+      {"label":"MEDIUM","clause":"Danh sách tham khảo được treo {value} để sinh viên dễ tra cứu.","before":"tại tầng trệt","after":["cạnh cửa phòng thi","trên bảng tin hành lang","ở bàn hỗ trợ","tại lối vào khu phòng thực hành","gần bàn đổi ca"],"reason":"Đổi vị trí bản thông tin hỗ trợ, giờ thi và danh sách chính thức được giữ."},
+      {"label":"HIGH","clause":"Giờ bắt đầu chính thức của ca bù là {value}.","before":"13:30","after":["13:00","15:30","08:30","17:00","12:30"],"reason":"Sửa giờ thi chính thức có thể đổi quyền dự thi đúng giờ."}
+    ]},
+    {"id":"en-hosting-contract","rules":[
+      {"label":"LOW","clause":"The service desk delivers {value} before maintenance.","before":"an advance notice","after":["an early notice","an advance notification","a prior notification","an advance advisory","an advance warning"],"reason":"The maintenance message is still delivered beforehand."},
+      {"label":"MEDIUM","clause":"The closure note is copied to the {value} for reference.","before":"service desk archive","after":["shared incident log","support repository","customer record folder","maintenance ledger","operations wiki"],"reason":"Changes a reference copy destination while preserving the service terms."},
+      {"label":"HIGH","clause":"Termination requires {value} of notice.","before":"30 calendar days","after":["10 calendar days","5 working days","60 calendar days","24 hours","1 working day"],"reason":"Changes the operative notice period."}
+    ]},
+    {"id":"en-freight-invoice","rules":[
+      {"label":"LOW","clause":"Settlement follows a check against the {value}.","before":"pallet count","after":["number of pallets","recorded pallet total","pallet tally","total pallet count","pallet quantity"],"reason":"All variants refer to the same counted pallets."},
+      {"label":"MEDIUM","clause":"A tracking copy is kept in the {value} after dispatch.","before":"carrier folder","after":["dispatch register","shared archive","broker portal","route ledger","delivery queue"],"reason":"Changes where a non-authoritative tracking copy is stored."},
+      {"label":"HIGH","clause":"Finance releases payment {value}.","before":"after proof of delivery is matched","after":["before proof of delivery is received","without proof of delivery","on receipt of a carrier email","after loading instead of delivery","once an invoice number is present"],"reason":"Changes the condition for payment release."}
+    ]},
+    {"id":"en-energy-report","rules":[
+      {"label":"LOW","clause":"Quarterly peak demand declined by {value}.","before":"6.5%","after":["6.50%","6.500%","6.5000%","6.5 percent","six and a half percent"],"reason":"The percentage is unchanged."},
+      {"label":"MEDIUM","clause":"The audit copy of the meter readings is indexed by {value}.","before":"meter ID","after":["log timestamp","floor identifier","measurement block","workshop code","collection date"],"reason":"Changes access to the audit copy rather than the reported result."},
+      {"label":"HIGH","clause":"The approved peak demand reduction is {value}.","before":"6.5%","after":["6.0%","16.5%","0.65%","65%","1.5%"],"reason":"Changes an approved measure in the main finding."}
+    ]},
+    {"id":"en-travel-policy","rules":[
+      {"label":"LOW","clause":"The claimant retains the {value} for reimbursement.","before":"itemized receipt","after":["itemised receipt","receipt showing item details","receipt with line items","item-by-item receipt","detailed receipt"],"reason":"The required evidence preserves item-level detail."},
+      {"label":"MEDIUM","clause":"Claimants receive a courtesy reminder through the {value}.","before":"finance portal","after":["travel mailbox","department newsletter","support queue","calendar notice","trip dashboard"],"reason":"Changes only the reminder channel."},
+      {"label":"HIGH","clause":"Reimbursement is {value}available for privately arranged upgrades.","before":"not ","after":["","always ","normally ","unconditionally ","automatically "],"reason":"Removes or reverses the exclusion of upgrades."}
+    ]},
+    {"id":"en-lab-record","rules":[
+      {"label":"LOW","clause":"A second {value} was completed under supervision.","before":"observation","after":["assessment observation","observed check","session of observation","supervised check","recorded observation"],"reason":"Describes the same supervised observation."},
+      {"label":"MEDIUM","clause":"A copy of the observation is indexed by {value}.","before":"session code","after":["session date","module identifier","lab station","assessor code","case number"],"reason":"The reference copy retrieval changes, while the competency decision stays fixed."},
+      {"label":"HIGH","clause":"The recorded grade is {value}.","before":"provisional pending safety review","after":["final","confirmed without safety review","withdrawn","invalid pending a new attempt","approved as the official result"],"reason":"Changes whether the competency decision is final, withdrawn or requires review."}
+    ]},
+    {"id":"en-consent-form","rules":[
+      {"label":"LOW","clause":"The form records the {value} for archiving the images.","before":"participant's permission","after":["participant’s permission","permission given by the participant","consent of the participant","participant's consent","permission from the participant"],"reason":"Keeps the same authorization and subject."},
+      {"label":"MEDIUM","clause":"The coordinator files a reference copy under {value}.","before":"the workshop code","after":["the session identifier","the filing date","the event folder","the coordinator's index","the review ticket"],"reason":"Changes the location or index of an internal copy."},
+      {"label":"HIGH","clause":"The participant authorizes use in {value}.","before":"the internal workshop archive","after":["the internal workshop archive and the public newsletter","public advertising","a third-party campaign","the public website","a partner's media library"],"reason":"Expands or changes the permitted audience."}
+    ]},
+    {"id":"en-supplier-contract","rules":[
+      {"label":"LOW","clause":"The supplier must acknowledge the notice within {value}.","before":"2 working days","after":["two working days","02 working days","2 (two) working days","two workdays","2 workdays"],"reason":"Preserves the same working-day period."},
+      {"label":"MEDIUM","clause":"The reference copy is filed alongside the {value}.","before":"sample register","after":["inspection photographs","delivery notes","quality log","lot index","corrective-action history"],"reason":"Changes secondary filing only."},
+      {"label":"HIGH","clause":"Batch acceptance {value}.","before":"requires a completed sampling sheet","after":["does not require sampling","is automatic on delivery","requires approval by the supplier alone","is allowed with incomplete sampling","precedes inspection"],"reason":"Changes acceptance conditions for a delivered batch."}
+    ]},
+    {"id":"en-grant-report","rules":[
+      {"label":"LOW","clause":"Eligible expenditure is reported through {value}.","before":"31 October 2026","after":["31 Oct 2026","October 31, 2026","2026-10-31","31/10/2026","October 31st, 2026"],"reason":"Represents the same date."},
+      {"label":"MEDIUM","clause":"Approval copies are sorted by {value} for audit retrieval.","before":"budget code","after":["request date","approval batch","department index","archive lot","transaction reference"],"reason":"Changes filing, not whether an expense is eligible."},
+      {"label":"HIGH","clause":"Eligible expenditure is reported through {value}.","before":"31 October 2026","after":["30 September 2026","30 November 2026","31 December 2026","31 October 2025","1 October 2026"],"reason":"Changes the reporting boundary of the grant."}
+    ]},
+    {"id":"en-shift-notice","rules":[
+      {"label":"LOW","clause":"The duty supervisor reviews the visitor log at {value}.","before":"19:00","after":["7:00 p.m.","7 pm","19h00","19:00 hours","seven in the evening"],"reason":"Preserves the same review time."},
+      {"label":"MEDIUM","clause":"A courtesy handover notice is posted at the {value}.","before":"main desk","after":["staff entrance","shift room","control panel","supervisor station","visitor counter"],"reason":"Changes a notification location without changing gate authority."},
+      {"label":"HIGH","clause":"The east gate {value}.","before":"remains closed unless the desk authorizes access","after":["remains open until the desk intervenes","opens to all visitors","may be opened without authorization","is opened by any visitor with a pass","permits access without a security check"],"reason":"Changes gate access authorization."}
+    ]},
+    {"id":"en-course-record","rules":[
+      {"label":"LOW","clause":"The panel awards {value} toward the elective requirement.","before":"3 credits","after":["three credits","03 credits","3.0 credits","3.00 credits","3 (three) credits"],"reason":"All versions award exactly three elective credits."},
+      {"label":"MEDIUM","clause":"A working copy of the review is listed by {value}.","before":"module code","after":["meeting date","document sequence","agenda reference","review session","record identifier"],"reason":"Changes working copy retrieval but keeps the decision."},
+      {"label":"HIGH","clause":"The panel awards {value} toward the elective requirement.","before":"3 credits","after":["6 credits","0 credits","2 credits","12 credits","1 credit"],"reason":"Changes the credit award."}
+    ]}
+  ]
+}

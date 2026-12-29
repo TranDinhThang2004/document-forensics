@@ -1,0 +1,25 @@
+{
+  "manifest_version": "0.1.0",
+  "status": "proposal_pending_shared_contract",
+  "row_unit": "one_change_event",
+  "declared_text_contract": "ChangeEvent draft 0.1.0 under contracts/",
+  "missing_value": "null",
+  "value_rules": "Use zero only for a measured zero. Missing, unsupported and not applicable observations keep null and an explicit reason. A text insertion or deletion side with an observed empty fragment is measured as length zero.",
+  "missing_reasons": ["unavailable", "unsupported", "not_applicable"],
+  "features": [
+    {"name": "change_type", "type": "categorical", "unit": null, "source": "draft ChangeEvent.change_type", "definition": "Versioned category emitted by the diff engine."},
+    {"name": "original_char_count", "type": "integer", "unit": "unicode_code_point", "source": "draft ChangeEvent.original.text", "definition": "Length of the original text fragment."},
+    {"name": "modified_char_count", "type": "integer", "unit": "unicode_code_point", "source": "draft ChangeEvent.modified.text", "definition": "Length of the modified text fragment."},
+    {"name": "char_count_delta", "type": "integer", "unit": "unicode_code_point", "source": "original_char_count and modified_char_count", "definition": "Modified count minus original count. Both counts are required."},
+    {"name": "numeric_token_changed", "type": "boolean", "unit": null, "source": "observed before/after fragments plus locale", "definition": "A numeric token differs after locale-aware tokenization. Keep null if the locale or fragment is unavailable."},
+    {"name": "date_token_changed", "type": "boolean", "unit": null, "source": "observed before/after fragments plus locale", "definition": "An unambiguous parsed date differs or is added or removed. Ambiguous formats retain null."},
+    {"name": "negation_marker_changed", "type": "boolean", "unit": null, "source": "observed text fragments plus language", "definition": "Presence of a language-specific negation marker changes. This lexical signal does not infer sentence meaning."},
+    {"name": "table_nesting_depth", "type": "integer", "unit": "table_level", "source": "proposed typed table location", "definition": "One for a top-level table, two for a table nested in one cell."},
+    {"name": "image_media_hash_changed", "type": "boolean", "unit": null, "source": "proposed before/after image evidence", "definition": "Two available SHA-256 digests of embedded media bytes differ."},
+    {"name": "image_geometry_changed", "type": "boolean", "unit": null, "source": "proposed before/after inline geometry evidence", "definition": "Displayed width or height differs when both observations are available."},
+    {"name": "format_attribute_count", "type": "integer", "unit": "attribute", "source": "proposed before/after direct formatting evidence", "definition": "Count of paired attributes with differences. Inherited, explicit and unavailable formatting are distinguished by the evidence."},
+    {"name": "metadata_key_family", "type": "categorical", "unit": null, "source": "proposed metadata event key", "definition": "Versioned category for the changed metadata key; volatile-field policy requires group agreement."}
+  ],
+  "traceability_only": ["event_id", "template_id", "source_id", "document_sha256", "synthetic_case_id"],
+  "excluded_from_features": ["ground_truth", "annotation_method", "semantic_impact_label", "tampered_label", "dataset_split"]
+}

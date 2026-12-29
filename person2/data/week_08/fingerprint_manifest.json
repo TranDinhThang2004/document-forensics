@@ -1,0 +1,507 @@
+{
+  "dataset_version": "1.0.0",
+  "policy_state": "proposal_pending_shared_fingerprint",
+  "case_count": 16,
+  "config_sha256": "810b415ef2b7c0dbc8f300650fc8f45decb5617839ffcd6a74e84c47f3ddca64",
+  "cases": [
+    {
+      "case_id": "same-file",
+      "origin": "copy",
+      "source_pair_id": null,
+      "metadata_field": null,
+      "raw_relation": "equal",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+      },
+      "original": "pairs/same-file/original.docx",
+      "modified": "pairs/same-file/modified.docx",
+      "ground_truth": "pairs/same-file/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": []
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "file-renamed",
+      "origin": "rename",
+      "source_pair_id": null,
+      "metadata_field": null,
+      "raw_relation": "equal",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+      },
+      "original": "pairs/file-renamed/original.docx",
+      "modified": "pairs/file-renamed/same-document-new-name.docx",
+      "ground_truth": "pairs/file-renamed/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": []
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "zip-repacked",
+      "origin": "repack",
+      "source_pair_id": null,
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "f589677d33f81ef04ad0e494d86f7eef2dbdaf2724d9006cb682ee7c2772adf9"
+      },
+      "original": "pairs/zip-repacked/original.docx",
+      "modified": "pairs/zip-repacked/modified.docx",
+      "ground_truth": "pairs/zip-repacked/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": []
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "volatile-author",
+      "origin": "metadata",
+      "source_pair_id": null,
+      "metadata_field": "last_modified_by",
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "942da199a8e920edbcc90045b3b794d2ab398933774a28410ba72ec4c10d7976"
+      },
+      "original": "pairs/volatile-author/original.docx",
+      "modified": "pairs/volatile-author/modified.docx",
+      "ground_truth": "pairs/volatile-author/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "docProps/core.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "volatile-timestamp",
+      "origin": "metadata",
+      "source_pair_id": null,
+      "metadata_field": "modified",
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "7d8bfd0111e9128e98ddec99550c6a0f36f69d2d14a23ba146867c78eade2257"
+      },
+      "original": "pairs/volatile-timestamp/original.docx",
+      "modified": "pairs/volatile-timestamp/modified.docx",
+      "ground_truth": "pairs/volatile-timestamp/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "docProps/core.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "volatile-revision",
+      "origin": "metadata",
+      "source_pair_id": null,
+      "metadata_field": "revision",
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "30063e6e10a71501ee8ceda529f4f4c20c078c3beb839be1d83ff1bc7d0e367e"
+      },
+      "original": "pairs/volatile-revision/original.docx",
+      "modified": "pairs/volatile-revision/modified.docx",
+      "ground_truth": "pairs/volatile-revision/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "docProps/core.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "text-content",
+      "origin": "week03",
+      "source_pair_id": "week02/text/vi-service-contract",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "53fa3f9de53c961e7ff0a4dd8305a308731718f95731d23fe63bcf19dc329600",
+        "modified": "a854a68508809cbee87584355fa11c9c4a69dcd07d631fb59fe4189686e40331"
+      },
+      "original": "pairs/text-content/original.docx",
+      "modified": "pairs/text-content/modified.docx",
+      "ground_truth": "pairs/text-content/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [
+          "content"
+        ],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "table-content",
+      "origin": "week03",
+      "source_pair_id": "week02/table/vi-invoice",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "50027c0f1419d2f328daecf6c70d6580534d03d416bab56b42549faaa6305c4a",
+        "modified": "29627d0f55969d302fb41cfad6a3e9178eced6f351335fdc43c1c796b3861337"
+      },
+      "original": "pairs/table-content/original.docx",
+      "modified": "pairs/table-content/modified.docx",
+      "ground_truth": "pairs/table-content/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "structure",
+          "style",
+          "media"
+        ],
+        "changed": [
+          "content"
+        ],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "direct-format",
+      "origin": "week03",
+      "source_pair_id": "week02/format/vi-academic-record",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "59be8ef60379692633722f75097e042a3fab2ef411082adbbf517fc505f29199",
+        "modified": "a09921d3820e300109da4f4e3cca7444a18106a0aee4bc4ba69740fa6d0b2362"
+      },
+      "original": "pairs/direct-format/original.docx",
+      "modified": "pairs/direct-format/modified.docx",
+      "ground_truth": "pairs/direct-format/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "media"
+        ],
+        "changed": [
+          "style"
+        ],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "media-replaced",
+      "origin": "week03",
+      "source_pair_id": "week02/image/vi-water-report",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "0e6736e5582a4a2ecb83e55fa34ed94ad5285d2915e6cfae0957cbf6e2f855ef",
+        "modified": "a6a2979a613dbb032098df2c04d280b4f48ec65e237f4a9a263174c5a6d4ccd8"
+      },
+      "original": "pairs/media-replaced/original.docx",
+      "modified": "pairs/media-replaced/modified.docx",
+      "ground_truth": "pairs/media-replaced/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/media/image1.png"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "structure",
+          "style"
+        ],
+        "changed": [
+          "media"
+        ],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "geometry-only",
+      "origin": "week03",
+      "source_pair_id": "week03/image/water-image-geometry",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "0e6736e5582a4a2ecb83e55fa34ed94ad5285d2915e6cfae0957cbf6e2f855ef",
+        "modified": "74e0dbd13f63c893145d8d39934d8a79b3fc72ec07a1ab3aff29db13b0b9fcd0"
+      },
+      "original": "pairs/geometry-only/original.docx",
+      "modified": "pairs/geometry-only/modified.docx",
+      "ground_truth": "pairs/geometry-only/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": [
+          "style",
+          "structure"
+        ]
+      }
+    },
+    {
+      "case_id": "relationship-renamed",
+      "origin": "week03",
+      "source_pair_id": "week03/image/grant-image-relationship",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "a0e20622434b8673373c5739489c1653c3fad74417cdf3cbddf6c1a40c497a8d",
+        "modified": "77a60404c316b955525c85c605ab9ccf2e8f882f5487245340436844c1fd1c92"
+      },
+      "original": "pairs/relationship-renamed/original.docx",
+      "modified": "pairs/relationship-renamed/modified.docx",
+      "ground_truth": "pairs/relationship-renamed/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/_rels/document.xml.rels",
+          "word/document.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "style",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "package-added",
+      "origin": "week04",
+      "source_pair_id": "exam-add-context-note",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "96132e8e1bf90e18f777e7f878450f284c8db28da3524b038e884055c9c94857",
+        "modified": "ce2447d8488144175bb8d7a9b28f242a0d74a94a383c86f7102f4a57d39faccd"
+      },
+      "original": "pairs/package-added/original.docx",
+      "modified": "pairs/package-added/modified.docx",
+      "ground_truth": "pairs/package-added/ground_truth.json",
+      "package_delta": {
+        "added_parts": [
+          "customXml/exam-add-context-note.xml"
+        ],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/_rels/document.xml.rels"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "style",
+          "media"
+        ],
+        "changed": [
+          "structure"
+        ],
+        "any_changed": []
+      }
+    },
+    {
+      "case_id": "section-margin",
+      "origin": "week04",
+      "source_pair_id": "equipment-top-margin",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "b77b82b0307b77d83b84d7f42df19312e9f6563f201b7bd3975c45884e23731e",
+        "modified": "9ea163f2b8da0608d106c41798dd5cc1ea6d4870cdf1b40b1ee0cb1f02bab36f"
+      },
+      "original": "pairs/section-margin/original.docx",
+      "modified": "pairs/section-margin/modified.docx",
+      "ground_truth": "pairs/section-margin/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": [
+          "structure",
+          "style"
+        ]
+      }
+    },
+    {
+      "case_id": "numbering-edited",
+      "origin": "week04",
+      "source_pair_id": "utility-number-start",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "453fd475f97b7ebe0682465e40e351083364325b017ac5d7ca2145116ad96c50",
+        "modified": "4b99af4ee15875ec68a6acf0f92329c3f74183c8e26931bdb375039e0d74528c"
+      },
+      "original": "pairs/numbering-edited/original.docx",
+      "modified": "pairs/numbering-edited/modified.docx",
+      "ground_truth": "pairs/numbering-edited/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/numbering.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "content",
+          "media"
+        ],
+        "changed": [],
+        "any_changed": [
+          "structure",
+          "style"
+        ]
+      }
+    },
+    {
+      "case_id": "header-text",
+      "origin": "week04",
+      "source_pair_id": "contract-header-reference",
+      "metadata_field": null,
+      "raw_relation": "different",
+      "raw_sha256": {
+        "original": "53fa3f9de53c961e7ff0a4dd8305a308731718f95731d23fe63bcf19dc329600",
+        "modified": "b3d557687c4c955d7a33ded213c4cfd78a742aada5890a24a99924a164aec2db"
+      },
+      "original": "pairs/header-text/original.docx",
+      "modified": "pairs/header-text/modified.docx",
+      "ground_truth": "pairs/header-text/ground_truth.json",
+      "package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/header1.xml"
+        ]
+      },
+      "proposed_components": {
+        "same": [
+          "style",
+          "media"
+        ],
+        "changed": [
+          "content"
+        ],
+        "any_changed": []
+      }
+    }
+  ]
+}

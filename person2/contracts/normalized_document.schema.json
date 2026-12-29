@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "NormalizedDocument (Week 1 proposal)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "document_id", "blocks"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "document_id": {"$ref": "#/$defs/id"},
+    "blocks": {
+      "type": "array",
+      "items": {
+        "oneOf": [
+          {"$ref": "#/$defs/paragraph"},
+          {"$ref": "#/$defs/table"}
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "run": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["run_id", "text"],
+      "properties": {
+        "run_id": {"$ref": "#/$defs/id"},
+        "text": {"type": "string"},
+        "style_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "paragraph": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "block_id", "runs"],
+      "properties": {
+        "kind": {"const": "paragraph"},
+        "block_id": {"$ref": "#/$defs/id"},
+        "style_id": {"$ref": "#/$defs/id"},
+        "runs": {"type": "array", "items": {"$ref": "#/$defs/run"}}
+      }
+    },
+    "table": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["kind", "block_id", "rows"],
+      "properties": {
+        "kind": {"const": "table"},
+        "block_id": {"$ref": "#/$defs/id"},
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "array",
+              "items": {"$ref": "#/$defs/paragraph"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

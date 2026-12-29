@@ -1,0 +1,435 @@
+[
+  {
+    "original": "cp-cloud-service-agreement-1.0",
+    "modified": "cp-cloud-service-agreement-1.1",
+    "source": "https://commonpaper.com/standards/cloud-service-agreement/versions/",
+    "changes": 14,
+    "counts": {
+      "text_replacement": 1,
+      "text_deletion": 1,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package_part_added": 3,
+      "package_part_removed": 3,
+      "package.relationship.modified": 2
+    },
+    "anchor": [
+      "Disclosing Party",
+      "Discloser"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000000",
+      "chg-000001"
+    ]
+  },
+  {
+    "original": "cp-cloud-service-agreement-1.1",
+    "modified": "cp-cloud-service-agreement-2.0",
+    "source": "https://commonpaper.com/standards/cloud-service-agreement/versions/",
+    "changes": 1097,
+    "counts": {
+      "text_deletion": 164,
+      "text_replacement": 265,
+      "text_insertion": 165,
+      "paragraph_formatting": 22,
+      "numbering.paragraph.modified": 6,
+      "run_formatting": 276,
+      "format.table.modified": 2,
+      "table_cell_edit": 21,
+      "table_cell_added": 72,
+      "table_cell_removed": 47,
+      "table.removed": 3,
+      "table.added": 5,
+      "header_edit": 4,
+      "footer_edit": 4,
+      "image_geometry_change": 1,
+      "header.modified": 1,
+      "footer.modified": 1,
+      "section.added": 1,
+      "header.added": 2,
+      "image.added": 1,
+      "footer.added": 2,
+      "style_change": 15,
+      "numbering_definition_edit": 1,
+      "metadata.modified": 4,
+      "package_part_removed": 3,
+      "package_part_added": 4,
+      "package.relationship.added": 3,
+      "package.relationship.removed": 1,
+      "package.relationship.modified": 1
+    },
+    "anchor": [
+      "",
+      "Framework Terms"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000009",
+      "chg-000358",
+      "chg-000359"
+    ]
+  },
+  {
+    "original": "cp-cloud-service-agreement-2.0",
+    "modified": "cp-cloud-service-agreement-2.1",
+    "source": "https://commonpaper.com/standards/cloud-service-agreement/versions/",
+    "changes": 10,
+    "counts": {
+      "text_replacement": 3,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package.relationship.modified": 3
+    },
+    "anchor": [
+      "Version 2.0",
+      "Version 2.1"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000001",
+      "chg-000002",
+      "chg-000003"
+    ]
+  },
+  {
+    "original": "cp-cloud-service-agreement-2.1",
+    "modified": "cp-cloud-service-agreement-3.0",
+    "source": "https://commonpaper.com/standards/cloud-service-agreement/versions/",
+    "changes": 269,
+    "counts": {
+      "paragraph_formatting": 17,
+      "numbering.paragraph.modified": 4,
+      "text_insertion": 35,
+      "text_deletion": 36,
+      "text_replacement": 65,
+      "run_formatting": 70,
+      "table_cell_edit": 11,
+      "table_cell_removed": 4,
+      "table.added": 1,
+      "table_cell_added": 1,
+      "footer_edit": 2,
+      "image_geometry_change": 1,
+      "header.modified": 1,
+      "footer.modified": 2,
+      "style_change": 1,
+      "metadata.modified": 3,
+      "package_part_added": 5,
+      "package_part_removed": 4,
+      "package.relationship.removed": 2,
+      "package.relationship.modified": 2,
+      "package.relationship.added": 2
+    },
+    "anchor": [
+      "",
+      "Supercap"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000218",
+      "chg-000229",
+      "chg-000233"
+    ]
+  },
+  {
+    "original": "cp-data-processing-agreement-1.0",
+    "modified": "cp-data-processing-agreement-1.1",
+    "source": "https://commonpaper.com/standards/data-processing-agreement/versions/",
+    "changes": 552,
+    "counts": {
+      "paragraph_formatting": 73,
+      "run_formatting": 345,
+      "numbering.paragraph.modified": 72,
+      "format.table.modified": 4,
+      "table_cell_edit": 6,
+      "header.added": 4,
+      "footer_edit": 1,
+      "footer.added": 4,
+      "style_change": 14,
+      "numbering_definition_edit": 12,
+      "metadata.modified": 2,
+      "package_part_removed": 2,
+      "package_part_added": 6,
+      "package.relationship.modified": 1,
+      "package.relationship.removed": 3,
+      "package.relationship.added": 3
+    },
+    "anchor": [
+      "the terms of Agreement",
+      "the terms of the Agreement"
+    ],
+    "in_files": false,
+    "matched": false,
+    "event_ids": []
+  },
+  {
+    "original": "cp-data-processing-agreement-1.1",
+    "modified": "cp-data-processing-agreement-1.2",
+    "source": "https://commonpaper.com/standards/data-processing-agreement/versions/",
+    "changes": 116,
+    "counts": {
+      "text_deletion": 17,
+      "run_formatting": 84,
+      "text_insertion": 9,
+      "text_replacement": 2,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "package.relationship.modified": 2
+    },
+    "anchor": [
+      "",
+      "Personnel Confidentiality"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000021"
+    ]
+  },
+  {
+    "original": "cp-design-partner-agreement-1.0",
+    "modified": "cp-design-partner-agreement-1.1",
+    "source": "https://commonpaper.com/standards/design-partner-agreement/versions/",
+    "changes": 8,
+    "counts": {
+      "text_replacement": 1,
+      "text_deletion": 1,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package.relationship.modified": 2
+    },
+    "anchor": [
+      "Disclosing Party",
+      "Discloser"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000000",
+      "chg-000001"
+    ]
+  },
+  {
+    "original": "cp-design-partner-agreement-1.1",
+    "modified": "cp-design-partner-agreement-1.2",
+    "source": "https://commonpaper.com/standards/design-partner-agreement/versions/",
+    "changes": 8,
+    "counts": {
+      "text_deletion": 1,
+      "table_cell_edit": 1,
+      "footer_edit": 2,
+      "metadata.modified": 2,
+      "package.relationship.modified": 2
+    }
+  },
+  {
+    "original": "cp-design-partner-agreement-1.2",
+    "modified": "cp-design-partner-agreement-1.3",
+    "source": "https://commonpaper.com/standards/design-partner-agreement/versions/",
+    "changes": 10,
+    "counts": {
+      "text_replacement": 3,
+      "text_deletion": 1,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package.relationship.modified": 2
+    },
+    "anchor": [
+      "allow any anyone else",
+      "allow anyone else"
+    ],
+    "in_files": false,
+    "matched": false,
+    "event_ids": []
+  },
+  {
+    "original": "cp-mutual-nda-1.0",
+    "modified": "cp-mutual-nda-1.1",
+    "source": "https://commonpaper.com/standards/mutual-nda/versions/",
+    "changes": 24,
+    "counts": {
+      "text_insertion": 1,
+      "run_formatting": 19,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "package.relationship.modified": 2
+    },
+    "anchor": [
+      "no less protective",
+      "no less protective of the Disclosing Party"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000000"
+    ]
+  },
+  {
+    "original": "cp-partnership-agreement-1.0",
+    "modified": "cp-partnership-agreement-1.1",
+    "source": "https://commonpaper.com/standards/partnership-agreement/versions/",
+    "changes": 13,
+    "counts": {
+      "text_deletion": 2,
+      "text_replacement": 4,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package.relationship.modified": 3
+    },
+    "anchor": [
+      "Limitation not Liability",
+      "Limitation of Liability"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000000",
+      "chg-000001"
+    ]
+  },
+  {
+    "original": "cp-partnership-agreement-1.1",
+    "modified": "cp-partnership-agreement-1.2",
+    "source": "https://commonpaper.com/standards/partnership-agreement/versions/",
+    "changes": 85,
+    "counts": {
+      "text_deletion": 16,
+      "run_formatting": 48,
+      "text_replacement": 13,
+      "text_insertion": 3,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "package.relationship.modified": 3
+    },
+    "anchor": [
+      "Payment & Fees",
+      "Payment & Taxes"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000015"
+    ]
+  },
+  {
+    "original": "cp-pilot-agreement-1.0",
+    "modified": "cp-pilot-agreement-1.1",
+    "source": "https://commonpaper.com/standards/pilot-agreement/versions/",
+    "changes": 14,
+    "counts": {
+      "text_replacement": 5,
+      "text_deletion": 1,
+      "table_cell_edit": 3,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package.relationship.modified": 2
+    }
+  },
+  {
+    "original": "cp-professional-services-agreement-1.0",
+    "modified": "cp-professional-services-agreement-1.1",
+    "source": "https://commonpaper.com/standards/professional-services-agreement/versions/",
+    "changes": 8,
+    "counts": {
+      "text_replacement": 1,
+      "text_deletion": 1,
+      "table_cell_edit": 1,
+      "footer_edit": 1,
+      "metadata.modified": 2,
+      "package.relationship.modified": 2
+    },
+    "anchor": [
+      "Disclosing Party",
+      "Discloser"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000000",
+      "chg-000001"
+    ]
+  },
+  {
+    "original": "cp-service-level-agreement-1.0",
+    "modified": "cp-service-level-agreement-2.0",
+    "source": "https://commonpaper.com/standards/service-level-agreement/versions/",
+    "changes": 1275,
+    "counts": {
+      "text_deletion": 185,
+      "text_replacement": 298,
+      "text_insertion": 198,
+      "paragraph_formatting": 32,
+      "numbering.paragraph.modified": 22,
+      "run_formatting": 292,
+      "format.table.modified": 2,
+      "table_cell_edit": 21,
+      "table_cell_added": 82,
+      "table_cell_removed": 57,
+      "table.removed": 4,
+      "table.added": 6,
+      "header_edit": 4,
+      "footer_edit": 6,
+      "image_geometry_change": 1,
+      "header.modified": 2,
+      "footer.modified": 2,
+      "section.added": 1,
+      "header.added": 2,
+      "image.added": 1,
+      "footer.added": 2,
+      "style_change": 24,
+      "numbering_definition_edit": 3,
+      "metadata.modified": 4,
+      "package_part_removed": 4,
+      "package_part_added": 7,
+      "package.relationship.removed": 4,
+      "package.relationship.added": 8,
+      "package.relationship.modified": 1
+    },
+    "anchor": [
+      "",
+      "Response Time"
+    ],
+    "in_files": true,
+    "matched": true,
+    "event_ids": [
+      "chg-000741",
+      "chg-000742",
+      "chg-000743"
+    ]
+  },
+  {
+    "original": "cp-software-license-agreement-1.0",
+    "modified": "cp-software-license-agreement-1.1",
+    "source": "https://commonpaper.com/standards/software-license-agreement/versions/",
+    "changes": 159,
+    "counts": {
+      "text_deletion": 5,
+      "paragraph_formatting": 1,
+      "numbering.paragraph.modified": 1,
+      "text_insertion": 2,
+      "text_replacement": 1,
+      "table.removed": 5,
+      "table_cell_removed": 106,
+      "header_edit": 5,
+      "image_geometry_change": 1,
+      "header.removed": 5,
+      "footer.removed": 5,
+      "footer_edit": 3,
+      "section.removed": 2,
+      "image.removed": 2,
+      "style_change": 1,
+      "metadata.modified": 3,
+      "package_part_removed": 8,
+      "package.relationship.removed": 3
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional RiskResult v1",
+  "oneOf": [
+    {
+      "type": "object", "additionalProperties": false,
+      "required": ["status","method","score","severity","policy_version","unsupported_event_count","contributions","anomaly"],
+      "properties": {
+        "status": {"const":"scored"},
+        "method": {"const":"weighted_rules"},
+        "score": {"type":"number","minimum":0,"maximum":100},
+        "severity": {"enum":["LOW","MEDIUM","HIGH"]},
+        "policy_version": {"const":"1.0.0"},
+        "unsupported_event_count": {"type":"integer","minimum":0},
+        "contributions": {"type":"array","items":{"$ref":"#/$defs/contribution"}},
+        "anomaly": {"$ref":"#/$defs/anomaly"}
+      }
+    },
+    {
+      "type":"object","additionalProperties":false,"required":["status","reason"],
+      "properties":{"status":{"const":"unavailable"},"reason":{"enum":["missing_document_stats","unsupported_events"]}}
+    }
+  ],
+  "$defs": {
+    "text": {"type":"string","minLength":1},
+    "contribution": {
+      "type":"object","additionalProperties":false,
+      "required":["feature","label","reason","observed","cap","weight","points","event_ids"],
+      "properties":{
+        "feature":{"enum":["text_events","sensitive_text_events","table_events","format_events","structure_events","image_media_events","image_layout_events","multi_family_count","change_density"]},
+        "label":{"$ref":"#/$defs/text"},"reason":{"$ref":"#/$defs/text"},
+        "observed":{"type":"number","exclusiveMinimum":0},
+        "cap":{"type":"number","exclusiveMinimum":0},
+        "weight":{"type":"number","exclusiveMinimum":0,"maximum":100},
+        "points":{"type":"number","exclusiveMinimum":0,"maximum":100},
+        "event_ids":{"type":"array","minItems":1,"uniqueItems":true,"items":{"$ref":"#/$defs/text"}}
+      }
+    },
+    "anomaly": {
+      "oneOf":[
+        {
+          "type":"object","additionalProperties":false,
+          "required":["status","method","score","threshold","flagged","model_version","experimental"],
+          "properties":{
+            "status":{"const":"scored"},"method":{"const":"isolation_forest"},
+            "score":{"type":"number","minimum":0,"maximum":1},
+            "threshold":{"type":"number","minimum":0,"maximum":1},
+            "flagged":{"type":"boolean"},"model_version":{"const":"1.0.0"},"experimental":{"const":true}
+          }
+        },
+        {
+          "type":"object","additionalProperties":false,
+          "required":["status","reason"],
+          "properties":{"status":{"const":"unavailable"},"reason":{"enum":["not_enabled","model_unavailable","partial_features","inference_failed"]}}
+        }
+      ]
+    }
+  }
+}

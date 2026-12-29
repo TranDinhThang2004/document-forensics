@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kiểm tra tài liệu · Document Forensics</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f7;color:#163047;font:16px/1.55 system-ui,sans-serif}
+header{background:#133149;color:white;padding:20px 6%;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header a{color:#b9e3e4}main{max-width:940px;margin:6vh auto;padding:0 24px}h1{font-size:clamp(28px,4vw,42px);line-height:1.2;margin-bottom:12px}
+p,time{color:#496175}form,section{background:white;border:1px solid #d5e1e6;border-radius:14px;padding:clamp(16px,3vw,30px);margin:24px 0}
+.files{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px}
+label{display:grid;gap:16px;min-width:0;padding:22px;border:1px dashed #81a3b2;border-radius:9px;background:#f8fbfc;font-weight:650}
+input{width:100%;min-width:0;color:#425d72}input::file-selector-button,button{font:inherit;cursor:pointer;border:0;border-radius:7px;padding:10px 16px}
+input::file-selector-button{background:#e0ecf1;color:#163047;margin-right:10px}button{background:#006c68;color:white;font-weight:650;margin-top:22px}
+button:disabled{opacity:.6}output{display:block;margin-top:10px;color:#81421b}h2{font-size:20px;margin:0 0 10px}
+#history a{color:#00635f;display:block;overflow-wrap:anywhere;padding:12px 0;border-top:1px solid #e0e8ed;text-decoration:none}
+#history a:hover{text-decoration:underline}time{display:block;font-size:14px}
+</style>
+<header><strong>Document Forensics</strong><a href="/docs">Tài liệu API</a></header>
+<main>
+<h1>So sánh hai tài liệu Word</h1>
+<p><a href="/app/">Mở giao diện tích hợp AI và báo cáo</a></p>
+<p><a href="/app/?mode=inspect">Giám định một tệp</a> · <a href="/app/?mode=cases">Tìm hồ sơ và đối chiếu phiên bản</a></p>
+<p>Chọn hai tệp cùng định dạng DOCX, XLSX, PPTX hoặc PDF, tối đa 20 MiB mỗi tệp. Hệ thống sẽ đối chiếu nội dung, định dạng và hình ảnh từng trang.</p>
+<form id="upload" enctype="multipart/form-data" method="post" action="/analyze">
+  <div class="files">
+    <label>Bản gốc<input required name="original" type="file" accept=".docx,.xlsx,.pptx,.pdf"></label>
+    <label>Bản cần kiểm tra<input required name="modified" type="file" accept=".docx,.xlsx,.pptx,.pdf"></label>
+  </div>
+  <button>Phân tích tài liệu</button>
+  <output aria-live="polite"></output>
+</form>
+<section><h2>Lịch sử phân tích</h2><div id="history">Đang tải…</div></section>
+</main>
+<script>
+const form = document.querySelector('form');
+const message = document.querySelector('output');
+form.onsubmit = async event => {
+  event.preventDefault();
+  const button = form.querySelector('button');
+  button.disabled = true;
+  message.textContent = 'Đang so sánh và dựng ảnh từng trang…';
+  try {
+    const response = await fetch(form.action, {method:'POST', body:new FormData(form)});
+    const data = await response.json();
+    if (!response.ok) {
+      message.textContent = 'Phân tích thất bại. ' + data.detail;
+      return;
+    }
+    location.assign(data.viewer_url);
+  } catch {
+    message.textContent = 'Không nhận được báo cáo. Kiểm tra Terminal đang chạy API.';
+  } finally { button.disabled = false; }
+};
+const list = document.getElementById('history');
+fetch('/history').then(response => response.json()).then(items => {
+  list.textContent = items.length ? '' : 'Chưa có báo cáo đã lưu.';
+  for (const item of items) {
+    const link = document.createElement('a');
+    link.href = item.workspace || item.url;
+    link.textContent = item.original + ' → ' + item.modified;
+    const time = document.createElement('time');
+    time.textContent = new Date(item.time * 1000).toLocaleString('vi-VN');
+    link.append(time);
+    list.append(link);
+  }
+}).catch(() => {list.textContent = 'Không tải được lịch sử.'});
+</script>
+</html>

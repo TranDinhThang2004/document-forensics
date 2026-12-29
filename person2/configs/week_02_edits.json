@@ -1,0 +1,18 @@
+{
+  "table": [
+    {"template_id": "vi-invoice", "path": [[0, 1, 3]], "before": "2.400.000 đ", "after": "2.640.000 đ"},
+    {"template_id": "vi-stock-report", "path": [[0, 3, 0], [0, 0, 0]], "before": "Niêm phong đối chiếu theo sổ khu tạm.", "after": "Niêm phong đã đối chiếu lúc 16 giờ."},
+    {"template_id": "en-freight-invoice", "path": [[0, 2, 1]], "before": "3", "after": "4"}
+  ],
+  "image": [
+    {"template_id": "vi-water-report", "index": 0, "before_percent": 88, "after_percent": 63},
+    {"template_id": "en-energy-report", "index": 0, "before_percent": 96, "after_percent": 81},
+    {"template_id": "en-grant-report", "index": 0, "before_percent": 82, "after_percent": 95}
+  ],
+  "format": [
+    {"template_id": "vi-equipment-form", "paragraph_text": "Tổ trực đối chiếu phụ kiện theo danh mục và ghi nhận thiết bị hư hỏng trong lần kiểm kê cuối ca.", "run_index": 0, "attribute": "bold", "value": true},
+    {"template_id": "en-travel-policy", "paragraph_text": "Submission", "run_index": 0, "attribute": "italic", "value": true},
+    {"template_id": "vi-academic-record", "paragraph_text": "Đối chiếu điểm", "run_index": 0, "attribute": "color_rgb", "value": "A12622"},
+    {"template_id": "en-lab-record", "paragraph_text": "Decision", "run_index": 0, "attribute": "size_pt", "value": 22}
+  ]
+}

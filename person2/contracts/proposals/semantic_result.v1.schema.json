@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional SemanticResult for an Analyze change event (Week 6 proposal)",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "label", "method", "model_version", "similarity", "context_similarity"],
+      "properties": {
+        "status": {"const": "scored"},
+        "label": {"enum": ["LOW", "MEDIUM", "HIGH"]},
+        "method": {"const": "context_logistic"},
+        "model_version": {"enum": ["1.0.0", "2.0.0"]},
+        "similarity": {"type": "number", "minimum": -1, "maximum": 1},
+        "context_similarity": {"type": "number", "minimum": -1, "maximum": 1}
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reason"],
+      "properties": {
+        "status": {"const": "unavailable"},
+        "reason": {"enum": ["missing_context", "model_unavailable", "inference_failed"]}
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "reason"],
+      "properties": {"status": {"const": "not_applicable"}, "reason": {"const": "non_text_change"}}
+    }
+  ]
+}

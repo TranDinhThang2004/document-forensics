@@ -1,0 +1,20 @@
+{
+  "schema_version": "0.1.0",
+  "event_id": "event-0",
+  "source": "exact_diff",
+  "change_type": "text_replacement",
+  "original": {
+    "document_id": "original",
+    "paragraph_id": "paragraph-0",
+    "text": "15",
+    "start": 9,
+    "end": 11
+  },
+  "modified": {
+    "document_id": "modified",
+    "paragraph_id": "paragraph-0",
+    "text": "30",
+    "start": 9,
+    "end": 11
+  }
+}

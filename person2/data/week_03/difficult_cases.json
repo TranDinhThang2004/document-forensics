@@ -1,0 +1,112 @@
+{
+  "annotation_method": "authored_synthetic_review_notes",
+  "review_count": 13,
+  "pairs": [
+    {
+      "pair_id": "week02/text/vi-access-notice",
+      "tags": [
+        "negation",
+        "small_edit"
+      ],
+      "note": "Xóa từ phủ định làm đổi nghĩa quy định ra vào dù chỉ đổi vài ký tự."
+    },
+    {
+      "pair_id": "week02/text/vi-invoice",
+      "tags": [
+        "date",
+        "small_edit"
+      ],
+      "note": "Đổi tháng đến hạn, cần đọc vai trò của ngày trong ngữ cảnh thanh toán."
+    },
+    {
+      "pair_id": "week02/text/en-consent-form",
+      "tags": [
+        "scope",
+        "context"
+      ],
+      "note": "Thêm phạm vi công khai làm thay đổi quyền sử dụng ảnh."
+    },
+    {
+      "pair_id": "week02/text/en-course-record",
+      "tags": [
+        "numeric",
+        "small_edit"
+      ],
+      "note": "Một chữ số đổi số tín chỉ được công nhận."
+    },
+    {
+      "pair_id": "week02/table/vi-stock-report",
+      "tags": [
+        "nested_cell",
+        "localization"
+      ],
+      "note": "Ô sửa nằm trong bảng con nên dễ quy nhầm về đoạn hoặc ô ngoài."
+    },
+    {
+      "pair_id": "week02/format/vi-academic-record",
+      "tags": [
+        "cosmetic",
+        "false_positive_control"
+      ],
+      "note": "Màu chữ thay đổi nhưng văn bản nguyên vẹn. Đây là đối chứng cho diff nội dung."
+    },
+    {
+      "pair_id": "week03/multi-text/hosting-notice",
+      "tags": [
+        "repeated_anchor",
+        "multi_edit",
+        "context"
+      ],
+      "note": "Có hai lần xuất hiện của notice. Chỉ lần trong điều khoản chấm dứt được sửa."
+    },
+    {
+      "pair_id": "week03/multi-text/travel-rule",
+      "tags": [
+        "negation",
+        "paraphrase",
+        "multi_edit"
+      ],
+      "note": "Bỏ phủ định và diễn đạt lại hạn nộp cùng xuất hiện. Hai phép sửa cần được đánh giá riêng."
+    },
+    {
+      "pair_id": "week03/multi-text/water-measurement",
+      "tags": [
+        "numeric_equivalence",
+        "multi_edit"
+      ],
+      "note": "2,4 và 2,40 biểu diễn cùng giá trị, nhưng số ngày quan trắc thực sự thay đổi."
+    },
+    {
+      "pair_id": "week03/table/water-remove-middle",
+      "tags": [
+        "row_shift",
+        "localization"
+      ],
+      "note": "Xóa hàng giữa làm đổi index các hàng bên dưới. Việc dịch chỉ số không tự tạo thêm sửa ô."
+    },
+    {
+      "pair_id": "week03/image/water-image-geometry",
+      "tags": [
+        "geometry_only",
+        "false_positive_control"
+      ],
+      "note": "Kích thước hiển thị đổi, bytes ảnh giữ nguyên."
+    },
+    {
+      "pair_id": "week03/image/grant-image-relationship",
+      "tags": [
+        "relationship_noise",
+        "false_positive_control"
+      ],
+      "note": "Chỉ đổi mã relationship, đích media và kích thước giữ nguyên. Dùng kiểm tra báo nhầm ảnh thay thế."
+    },
+    {
+      "pair_id": "week03/unchanged/warehouse-identical",
+      "tags": [
+        "identical",
+        "false_positive_control"
+      ],
+      "note": "Hai file giống nhau ở mức byte, kỳ vọng không có content event."
+    }
+  ]
+}

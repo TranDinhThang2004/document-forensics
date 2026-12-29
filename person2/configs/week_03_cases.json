@@ -1,0 +1,67 @@
+{
+  "expected_pair_count": 50,
+  "multi_text": [
+    {"id": "service-window", "template_id": "vi-service-contract", "edits": [
+      {"operation": "text_replacement", "anchor": "15 ngày", "text": "45 ngày làm việc"},
+      {"operation": "text_insertion", "anchor": "nghiệm thu", "text": " cuối kỳ"}
+    ]},
+    {"id": "warehouse-access", "template_id": "vi-access-notice", "edits": [
+      {"operation": "text_deletion", "anchor": "không "},
+      {"operation": "text_replacement", "anchor": "mỗi tối", "text": "mỗi cuối tuần"}
+    ]},
+    {"id": "assessment-process", "template_id": "vi-academic-record", "edits": [
+      {"operation": "text_insertion", "anchor": "có xác nhận của giảng viên", "text": " hoặc trợ giảng"},
+      {"operation": "text_replacement", "anchor": "mã nhóm học phần", "text": "mã đợt bổ sung"}
+    ]},
+    {"id": "hosting-notice", "template_id": "en-hosting-contract", "edits": [
+      {"operation": "text_replacement", "anchor": "30 calendar days", "text": "5 days"},
+      {"operation": "text_insertion", "anchor": "notice", "text": " via registered mail", "occurrence": 1}
+    ]},
+    {"id": "travel-rule", "template_id": "en-travel-policy", "edits": [
+      {"operation": "text_deletion", "anchor": "not "},
+      {"operation": "text_replacement", "anchor": "monthly close", "text": "month-end cutoff"}
+    ]},
+    {"id": "water-measurement", "template_id": "vi-water-report", "edits": [
+      {"operation": "text_replacement", "anchor": "2,4 bar", "text": "2,40 bar"},
+      {"operation": "text_replacement", "anchor": "năm ngày làm việc", "text": "ba ngày làm việc"}
+    ]},
+    {"id": "course-review", "template_id": "en-course-record", "edits": [
+      {"operation": "text_replacement", "anchor": "3 credits", "text": "12 credits"},
+      {"operation": "text_insertion", "anchor": "next review", "text": " in March"}
+    ]}
+  ],
+  "table_rows": [
+    {"id": "invoice-add-line", "template_id": "vi-invoice", "table": 0, "row": 3, "add": true, "values": ["LM-04", "Lọ mẫu", "10 chiếc", "300.000 đ"]},
+    {"id": "grant-add-line", "template_id": "en-grant-report", "table": 0, "row": 4, "add": true, "values": ["D-04", "USD 600", "USD 100"]},
+    {"id": "water-remove-middle", "template_id": "vi-water-report", "table": 0, "row": 2, "add": false, "values": ["Tây", "16", "0"]},
+    {"id": "course-remove-line", "template_id": "en-course-record", "table": 0, "row": 2, "add": false, "values": ["Field placement", "60", "Pending"]}
+  ],
+  "images": [
+    {"id": "equipment-image-content", "template_id": "vi-equipment-form", "kind": "media", "index": 0, "before_percent": 75, "after_percent": 56},
+    {"id": "stock-image-content", "template_id": "vi-stock-report", "kind": "media", "index": 0, "before_percent": 74, "after_percent": 92},
+    {"id": "water-image-geometry", "template_id": "vi-water-report", "kind": "geometry", "index": 0, "width_emu": 1828800, "height_emu": 243840},
+    {"id": "energy-image-geometry", "template_id": "en-energy-report", "kind": "geometry", "index": 0, "width_emu": 2057400, "height_emu": 365760},
+    {"id": "grant-image-relationship", "template_id": "en-grant-report", "kind": "relationship", "index": 0}
+  ],
+  "unchanged": [
+    {"id": "warehouse-identical", "template_id": "vi-access-notice"},
+    {"id": "hosting-identical", "template_id": "en-hosting-contract"},
+    {"id": "equipment-identical", "template_id": "vi-equipment-form"},
+    {"id": "consent-identical", "template_id": "en-consent-form"}
+  ],
+  "reviews": [
+    {"pair_id": "week02/text/vi-access-notice", "tags": ["negation", "small_edit"], "note": "Xóa từ phủ định làm đổi nghĩa quy định ra vào dù chỉ đổi vài ký tự."},
+    {"pair_id": "week02/text/vi-invoice", "tags": ["date", "small_edit"], "note": "Đổi tháng đến hạn, cần đọc vai trò của ngày trong ngữ cảnh thanh toán."},
+    {"pair_id": "week02/text/en-consent-form", "tags": ["scope", "context"], "note": "Thêm phạm vi công khai làm thay đổi quyền sử dụng ảnh."},
+    {"pair_id": "week02/text/en-course-record", "tags": ["numeric", "small_edit"], "note": "Một chữ số đổi số tín chỉ được công nhận."},
+    {"pair_id": "week02/table/vi-stock-report", "tags": ["nested_cell", "localization"], "note": "Ô sửa nằm trong bảng con nên dễ quy nhầm về đoạn hoặc ô ngoài."},
+    {"pair_id": "week02/format/vi-academic-record", "tags": ["cosmetic", "false_positive_control"], "note": "Màu chữ thay đổi nhưng văn bản nguyên vẹn. Đây là đối chứng cho diff nội dung."},
+    {"pair_id": "week03/multi-text/hosting-notice", "tags": ["repeated_anchor", "multi_edit", "context"], "note": "Có hai lần xuất hiện của notice. Chỉ lần trong điều khoản chấm dứt được sửa."},
+    {"pair_id": "week03/multi-text/travel-rule", "tags": ["negation", "paraphrase", "multi_edit"], "note": "Bỏ phủ định và diễn đạt lại hạn nộp cùng xuất hiện. Hai phép sửa cần được đánh giá riêng."},
+    {"pair_id": "week03/multi-text/water-measurement", "tags": ["numeric_equivalence", "multi_edit"], "note": "2,4 và 2,40 biểu diễn cùng giá trị, nhưng số ngày quan trắc thực sự thay đổi."},
+    {"pair_id": "week03/table/water-remove-middle", "tags": ["row_shift", "localization"], "note": "Xóa hàng giữa làm đổi index các hàng bên dưới. Việc dịch chỉ số không tự tạo thêm sửa ô."},
+    {"pair_id": "week03/image/water-image-geometry", "tags": ["geometry_only", "false_positive_control"], "note": "Kích thước hiển thị đổi, bytes ảnh giữ nguyên."},
+    {"pair_id": "week03/image/grant-image-relationship", "tags": ["relationship_noise", "false_positive_control"], "note": "Chỉ đổi mã relationship, đích media và kích thước giữ nguyên. Dùng kiểm tra báo nhầm ảnh thay thế."},
+    {"pair_id": "week03/unchanged/warehouse-identical", "tags": ["identical", "false_positive_control"], "note": "Hai file giống nhau ở mức byte, kỳ vọng không có content event."}
+  ]
+}

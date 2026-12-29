@@ -1,0 +1,898 @@
+{
+  "scope": "synthetic; event type counts per pair, no localization; nonempty page-side masks on 1000x1000 grid, renderer dependent",
+  "summary": {
+    "tp": 78,
+    "fp": 19,
+    "fn": 4,
+    "matched_pairs": 58,
+    "pairs": 70,
+    "precision": 0.8041237113402062,
+    "recall": 0.9512195121951219,
+    "f1": 0.8715083798882681,
+    "median_seconds": 4.180860250024125,
+    "mean_iou": 0.0018107309634994757,
+    "same_renderer_iou": 0.31056134512508243,
+    "raw_pass": 16,
+    "component_pass": 16
+  },
+  "visual": [
+    {
+      "case": "deadline",
+      "events": 1,
+      "linked": 1,
+      "iou": 0.0,
+      "same_renderer_iou": 0.5865650547037051,
+      "visual_change": true
+    },
+    {
+      "case": "inventory",
+      "events": 1,
+      "linked": 1,
+      "iou": 0.0,
+      "same_renderer_iou": 0.01788617886178862,
+      "visual_change": true
+    },
+    {
+      "case": "progress-image",
+      "events": 5,
+      "linked": 0,
+      "iou": 0.009053654817497378,
+      "same_renderer_iou": 0.25129342202512933,
+      "visual_change": true
+    },
+    {
+      "case": "bold-status",
+      "events": 1,
+      "linked": 0,
+      "iou": 0.0,
+      "same_renderer_iou": 0.5232689665865131,
+      "visual_change": true
+    },
+    {
+      "case": "unchanged",
+      "events": 0,
+      "linked": 0,
+      "iou": null,
+      "same_renderer_iou": null,
+      "visual_change": false
+    },
+    {
+      "case": "appendix-page",
+      "events": 2,
+      "linked": 2,
+      "iou": 0.0,
+      "same_renderer_iou": 0.17379310344827587,
+      "visual_change": true
+    }
+  ],
+  "fingerprints": [
+    {
+      "case": "same-file",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": []
+    },
+    {
+      "case": "file-renamed",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": []
+    },
+    {
+      "case": "zip-repacked",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": []
+    },
+    {
+      "case": "volatile-author",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": []
+    },
+    {
+      "case": "volatile-timestamp",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": []
+    },
+    {
+      "case": "volatile-revision",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": []
+    },
+    {
+      "case": "text-content",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "content",
+        "package"
+      ]
+    },
+    {
+      "case": "table-content",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "content",
+        "package"
+      ]
+    },
+    {
+      "case": "direct-format",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "package",
+        "style"
+      ]
+    },
+    {
+      "case": "media-replaced",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "media",
+        "package"
+      ]
+    },
+    {
+      "case": "geometry-only",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "package",
+        "structure"
+      ]
+    },
+    {
+      "case": "relationship-renamed",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "package"
+      ]
+    },
+    {
+      "case": "package-added",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "package",
+        "structure"
+      ]
+    },
+    {
+      "case": "section-margin",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "package",
+        "structure"
+      ]
+    },
+    {
+      "case": "numbering-edited",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "package",
+        "structure"
+      ]
+    },
+    {
+      "case": "header-text",
+      "raw_ok": true,
+      "components_ok": true,
+      "changed": [
+        "content",
+        "package"
+      ]
+    }
+  ],
+  "regression": [
+    {
+      "case": "week02/text/vi-service-contract",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-invoice",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-water-report",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-access-notice",
+      "expected": {
+        "text_deletion": 1
+      },
+      "observed": {
+        "text_deletion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-academic-record",
+      "expected": {
+        "text_insertion": 1
+      },
+      "observed": {
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-equipment-form",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-procurement-contract",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-utility-invoice",
+      "expected": {
+        "text_deletion": 1
+      },
+      "observed": {
+        "text_deletion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-stock-report",
+      "expected": {
+        "text_insertion": 1
+      },
+      "observed": {
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/vi-exam-notice",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-hosting-contract",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-freight-invoice",
+      "expected": {
+        "text_insertion": 1
+      },
+      "observed": {
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-energy-report",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_insertion": 1
+      },
+      "match": false
+    },
+    {
+      "case": "week02/text/en-travel-policy",
+      "expected": {
+        "text_deletion": 1
+      },
+      "observed": {
+        "text_deletion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-lab-record",
+      "expected": {
+        "text_deletion": 1
+      },
+      "observed": {
+        "text_deletion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-consent-form",
+      "expected": {
+        "text_insertion": 1
+      },
+      "observed": {
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-supplier-contract",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-grant-report",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 3
+      },
+      "match": false
+    },
+    {
+      "case": "week02/text/en-shift-notice",
+      "expected": {
+        "text_insertion": 1
+      },
+      "observed": {
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/text/en-course-record",
+      "expected": {
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/table/vi-invoice",
+      "expected": {
+        "table_cell_edit": 1
+      },
+      "observed": {
+        "table_cell_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/table/vi-stock-report",
+      "expected": {
+        "table_cell_edit": 1
+      },
+      "observed": {
+        "table_cell_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/table/en-freight-invoice",
+      "expected": {
+        "table_cell_edit": 1
+      },
+      "observed": {
+        "table_cell_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/image/vi-water-report",
+      "expected": {
+        "image_replacement": 1
+      },
+      "observed": {
+        "image_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/image/en-energy-report",
+      "expected": {
+        "image_replacement": 1
+      },
+      "observed": {
+        "image_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/image/en-grant-report",
+      "expected": {
+        "image_replacement": 1
+      },
+      "observed": {
+        "image_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/format/vi-equipment-form",
+      "expected": {
+        "run_formatting": 1
+      },
+      "observed": {
+        "run_formatting": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/format/en-travel-policy",
+      "expected": {
+        "run_formatting": 1
+      },
+      "observed": {
+        "run_formatting": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/format/vi-academic-record",
+      "expected": {
+        "run_formatting": 1
+      },
+      "observed": {
+        "run_formatting": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week02/format/en-lab-record",
+      "expected": {
+        "run_formatting": 1
+      },
+      "observed": {
+        "run_formatting": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/multi-text/service-window",
+      "expected": {
+        "text_insertion": 1,
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1,
+        "text_insertion": 2
+      },
+      "match": false
+    },
+    {
+      "case": "week03/multi-text/warehouse-access",
+      "expected": {
+        "text_deletion": 1,
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_deletion": 1,
+        "text_replacement": 1,
+        "text_insertion": 1
+      },
+      "match": false
+    },
+    {
+      "case": "week03/multi-text/assessment-process",
+      "expected": {
+        "text_insertion": 1,
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_insertion": 2,
+        "text_replacement": 1
+      },
+      "match": false
+    },
+    {
+      "case": "week03/multi-text/hosting-notice",
+      "expected": {
+        "text_insertion": 1,
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1,
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/multi-text/travel-rule",
+      "expected": {
+        "text_deletion": 1,
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_deletion": 1,
+        "text_replacement": 3
+      },
+      "match": false
+    },
+    {
+      "case": "week03/multi-text/water-measurement",
+      "expected": {
+        "text_replacement": 2
+      },
+      "observed": {
+        "text_insertion": 1,
+        "text_replacement": 1
+      },
+      "match": false
+    },
+    {
+      "case": "week03/multi-text/course-review",
+      "expected": {
+        "text_insertion": 1,
+        "text_replacement": 1
+      },
+      "observed": {
+        "text_replacement": 1,
+        "text_insertion": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/table/invoice-add-line",
+      "expected": {
+        "table_cell_added": 4
+      },
+      "observed": {
+        "table_cell_added": 4
+      },
+      "match": true
+    },
+    {
+      "case": "week03/table/grant-add-line",
+      "expected": {
+        "table_cell_added": 3
+      },
+      "observed": {
+        "table_cell_added": 3
+      },
+      "match": true
+    },
+    {
+      "case": "week03/table/water-remove-middle",
+      "expected": {
+        "table_cell_removed": 3
+      },
+      "observed": {
+        "table_cell_removed": 3
+      },
+      "match": true
+    },
+    {
+      "case": "week03/table/course-remove-line",
+      "expected": {
+        "table_cell_removed": 3
+      },
+      "observed": {
+        "table_cell_removed": 3
+      },
+      "match": true
+    },
+    {
+      "case": "week03/image/equipment-image-content",
+      "expected": {
+        "image_replacement": 1
+      },
+      "observed": {
+        "image_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/image/stock-image-content",
+      "expected": {
+        "image_replacement": 1
+      },
+      "observed": {
+        "image_replacement": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/image/water-image-geometry",
+      "expected": {
+        "image_geometry_change": 1
+      },
+      "observed": {
+        "image_geometry_change": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/image/energy-image-geometry",
+      "expected": {
+        "image_geometry_change": 1
+      },
+      "observed": {
+        "image_geometry_change": 1
+      },
+      "match": true
+    },
+    {
+      "case": "week03/image/grant-image-relationship",
+      "expected": {
+        "image_relationship_change": 1
+      },
+      "observed": {
+        "package.part.modified": 2
+      },
+      "match": false
+    },
+    {
+      "case": "week03/unchanged/warehouse-identical",
+      "expected": {},
+      "observed": {},
+      "match": true
+    },
+    {
+      "case": "week03/unchanged/hosting-identical",
+      "expected": {},
+      "observed": {},
+      "match": true
+    },
+    {
+      "case": "week03/unchanged/equipment-identical",
+      "expected": {},
+      "observed": {},
+      "match": true
+    },
+    {
+      "case": "week03/unchanged/consent-identical",
+      "expected": {},
+      "observed": {},
+      "match": true
+    },
+    {
+      "case": "contract-header-reference",
+      "expected": {
+        "header_edit": 1
+      },
+      "observed": {
+        "header_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "invoice-header-route",
+      "expected": {
+        "header_edit": 1
+      },
+      "observed": {
+        "header_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "water-header-period",
+      "expected": {
+        "header_edit": 1
+      },
+      "observed": {
+        "header_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "hosting-header-edition",
+      "expected": {
+        "header_edit": 1
+      },
+      "observed": {
+        "header_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "access-footer-distribution",
+      "expected": {
+        "footer_edit": 1
+      },
+      "observed": {
+        "footer_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "academic-footer-archive",
+      "expected": {
+        "footer_edit": 1
+      },
+      "observed": {
+        "footer_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "travel-footer-status",
+      "expected": {
+        "footer_edit": 1
+      },
+      "observed": {
+        "footer_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "consent-footer-contact",
+      "expected": {
+        "footer_edit": 1
+      },
+      "observed": {
+        "footer_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "equipment-top-margin",
+      "expected": {
+        "section_margin_edit": 1
+      },
+      "observed": {
+        "section_margin_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "procurement-bottom-margin",
+      "expected": {
+        "section_margin_edit": 1
+      },
+      "observed": {
+        "section_margin_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "freight-left-margin",
+      "expected": {
+        "section_margin_edit": 1
+      },
+      "observed": {
+        "section_margin_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "energy-right-margin",
+      "expected": {
+        "section_margin_edit": 1
+      },
+      "observed": {
+        "section_margin_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "lab-binding-gutter",
+      "expected": {
+        "section_margin_edit": 1
+      },
+      "observed": {
+        "section_margin_edit": 1
+      },
+      "match": true
+    },
+    {
+      "case": "utility-number-start",
+      "expected": {
+        "numbering_definition_edit": 1
+      },
+      "observed": {
+        "numbering.paragraph.modified": 2,
+        "numbering_definition_edit": 1
+      },
+      "match": false
+    },
+    {
+      "case": "stock-number-marker",
+      "expected": {
+        "numbering_definition_edit": 1
+      },
+      "observed": {
+        "numbering.paragraph.modified": 2,
+        "numbering_definition_edit": 1
+      },
+      "match": false
+    },
+    {
+      "case": "course-number-format",
+      "expected": {
+        "numbering_definition_edit": 1
+      },
+      "observed": {
+        "numbering.paragraph.modified": 2,
+        "numbering_definition_edit": 1
+      },
+      "match": false
+    },
+    {
+      "case": "exam-add-context-note",
+      "expected": {
+        "package_part_added": 1
+      },
+      "observed": {
+        "package_part_added": 1
+      },
+      "match": true
+    },
+    {
+      "case": "supplier-add-context-note",
+      "expected": {
+        "package_part_added": 1
+      },
+      "observed": {
+        "package_part_added": 1
+      },
+      "match": true
+    },
+    {
+      "case": "shift-remove-thumbnail",
+      "expected": {
+        "package_part_removed": 1
+      },
+      "observed": {
+        "package_part_removed": 1
+      },
+      "match": true
+    },
+    {
+      "case": "grant-renumber-relationship",
+      "expected": {
+        "package_relationship_id_changed": 1
+      },
+      "observed": {
+        "package.part.modified": 2
+      },
+      "match": false
+    }
+  ]
+}

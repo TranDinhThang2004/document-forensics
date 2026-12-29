@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Optional ProvenanceHistory output",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "document", "versions"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "document": {
+      "type": "object", "additionalProperties": false, "required": ["document_id", "title", "created_at"],
+      "properties": {"document_id": {"$ref": "#/$defs/text"}, "title": {"$ref": "#/$defs/text"}, "created_at": {"$ref": "#/$defs/timestamp"}}
+    },
+    "versions": {"type": "array", "items": {"$ref": "#/$defs/version"}},
+    "comparison": {
+      "type": "object", "additionalProperties": false, "required": ["original_version_id", "modified_version_id"],
+      "properties": {"original_version_id": {"$ref": "#/$defs/text"}, "modified_version_id": {"$ref": "#/$defs/text"}}
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "minLength": 1},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "hash": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "fingerprint": {
+      "type": "object", "additionalProperties": false,
+      "required": ["algorithm_version", "content", "structure", "style", "media"],
+      "properties": {
+        "algorithm_version": {"$ref": "#/$defs/text"},
+        "content": {"$ref": "#/$defs/hash"}, "structure": {"$ref": "#/$defs/hash"},
+        "style": {"$ref": "#/$defs/hash"}, "media": {"$ref": "#/$defs/hash"}
+      }
+    },
+    "version": {
+      "type": "object", "additionalProperties": false,
+      "required": ["version_id", "version_number", "parent_version_id", "file_name", "recorded_at", "raw_sha256", "fingerprint", "change_count"],
+      "properties": {
+        "version_id": {"$ref": "#/$defs/text"}, "version_number": {"type": "integer", "minimum": 1},
+        "parent_version_id": {"type": ["string", "null"]}, "file_name": {"$ref": "#/$defs/text"},
+        "recorded_at": {"$ref": "#/$defs/timestamp"}, "raw_sha256": {"$ref": "#/$defs/hash"},
+        "fingerprint": {"oneOf": [{"type": "null"}, {"$ref": "#/$defs/fingerprint"}]},
+        "change_count": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "model_version": "1.0.0",
+  "n_estimators": 160,
+  "validation_normal_alert_rate": 0.10,
+  "minimum_train_normals": 40,
+  "minimum_validation_normals": 15
+}

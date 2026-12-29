@@ -1,0 +1,42 @@
+{
+  "dataset_version": "1.0.0",
+  "scope": "controlled_synthetic_authorization_workflows",
+  "feature_rows": 240,
+  "template_count": 20,
+  "counts_by_label": {
+    "normal": 120,
+    "tampered": 120
+  },
+  "counts_by_split": {
+    "validation": 48,
+    "test": 48,
+    "train": 144
+  },
+  "template_splits": {
+    "en-consent-form": "validation",
+    "en-course-record": "test",
+    "en-energy-report": "train",
+    "en-freight-invoice": "test",
+    "en-grant-report": "validation",
+    "en-hosting-contract": "train",
+    "en-lab-record": "train",
+    "en-shift-notice": "train",
+    "en-supplier-contract": "train",
+    "en-travel-policy": "train",
+    "vi-academic-record": "train",
+    "vi-access-notice": "train",
+    "vi-equipment-form": "validation",
+    "vi-exam-notice": "train",
+    "vi-invoice": "validation",
+    "vi-procurement-contract": "train",
+    "vi-service-contract": "train",
+    "vi-stock-report": "test",
+    "vi-utility-invoice": "train",
+    "vi-water-report": "test"
+  },
+  "profile_count": 12,
+  "model_seed": 71,
+  "profiles_sha256": "35562873a0cf523a12896b349b7ac11a0dbfe007c6e349dbf2ca0562a904c07f",
+  "source_corpus_sha256": "b927a477c0e3e5c86f88ed7d039edb425f3950ac55283cf06fadedc2ce3759d2",
+  "features_sha256": "847e5014c4096c9fcf1bce56e7900922e79e977245e56194ceb175b1e2e79978"
+}

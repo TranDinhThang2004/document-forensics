@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChangeEvent (Week 1 proposal)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "source", "change_type", "original", "modified"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "event_id": {"type": "string", "minLength": 1},
+    "source": {"const": "exact_diff"},
+    "change_type": {"enum": ["text_insertion", "text_deletion", "text_replacement"]},
+    "original": {"$ref": "#/$defs/side"},
+    "modified": {"$ref": "#/$defs/side"}
+  },
+  "$defs": {
+    "side": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["document_id", "paragraph_id", "text", "start", "end"],
+      "properties": {
+        "document_id": {"type": "string", "minLength": 1},
+        "paragraph_id": {"type": "string", "minLength": 1},
+        "text": {"type": "string"},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 0}
+      }
+    },
+    "empty_text": {"properties": {"text": {"const": ""}}},
+    "nonempty_text": {"properties": {"text": {"minLength": 1}}}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"change_type": {"const": "text_insertion"}}},
+      "then": {
+        "properties": {
+          "original": {"$ref": "#/$defs/empty_text"},
+          "modified": {"$ref": "#/$defs/nonempty_text"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"change_type": {"const": "text_deletion"}}},
+      "then": {
+        "properties": {
+          "original": {"$ref": "#/$defs/nonempty_text"},
+          "modified": {"$ref": "#/$defs/empty_text"}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"change_type": {"const": "text_replacement"}}},
+      "then": {
+        "properties": {
+          "original": {"$ref": "#/$defs/nonempty_text"},
+          "modified": {"$ref": "#/$defs/nonempty_text"}
+        }
+      }
+    }
+  ]
+}

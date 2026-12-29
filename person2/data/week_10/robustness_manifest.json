@@ -1,0 +1,186 @@
+{
+  "scope": "authored_docx_robustness",
+  "fingerprint_cases": 16,
+  "fingerprint_manifest_sha256": "ecd04f1ad051f6f5532576293043b968536a5f8016fb49df7e6c972855e96439",
+  "fingerprint_case_ids": [
+    "same-file",
+    "file-renamed",
+    "zip-repacked",
+    "volatile-author",
+    "volatile-timestamp",
+    "volatile-revision",
+    "text-content",
+    "table-content",
+    "direct-format",
+    "media-replaced",
+    "geometry-only",
+    "relationship-renamed",
+    "package-added",
+    "section-margin",
+    "numbering-edited",
+    "header-text"
+  ],
+  "mixed_and_control_cases": [
+    {
+      "case_id": "control-office-resave",
+      "source_fixture": "original.docx",
+      "noise": "resave",
+      "noise_package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": []
+      },
+      "expected_content_events": [],
+      "original": "pairs/control-office-resave/original.docx",
+      "modified": "pairs/control-office-resave/modified.docx",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+      },
+      "ground_truth": "pairs/control-office-resave/ground_truth.json"
+    },
+    {
+      "case_id": "control-minor-format",
+      "source_fixture": "original.docx",
+      "noise": "format",
+      "noise_package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "expected_content_events": [],
+      "original": "pairs/control-minor-format/original.docx",
+      "modified": "pairs/control-minor-format/modified.docx",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "0d74ec4177d1f3f336c168e081d272f963e7cbdcdf9d83d03a402e4716ddcf7b"
+      },
+      "ground_truth": "pairs/control-minor-format/ground_truth.json"
+    },
+    {
+      "case_id": "deadline-with-metadata",
+      "source_fixture": "text.docx",
+      "noise": "metadata",
+      "noise_package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "docProps/core.xml"
+        ]
+      },
+      "expected_content_events": [
+        {
+          "modified": "text.docx",
+          "change_type": "text_replacement",
+          "location": {
+            "body_paragraph_index": 7
+          },
+          "before": "5 ngày làm việc",
+          "after": "10 ngày làm việc"
+        }
+      ],
+      "original": "pairs/deadline-with-metadata/original.docx",
+      "modified": "pairs/deadline-with-metadata/modified.docx",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "cf0c87ce52e5fd833e6bd4a98678de7d0511e6550e4d872de64c72699a01e2b5"
+      },
+      "ground_truth": "pairs/deadline-with-metadata/ground_truth.json"
+    },
+    {
+      "case_id": "deadline-with-format",
+      "source_fixture": "text.docx",
+      "noise": "format",
+      "noise_package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": [
+          "word/document.xml"
+        ]
+      },
+      "expected_content_events": [
+        {
+          "modified": "text.docx",
+          "change_type": "text_replacement",
+          "location": {
+            "body_paragraph_index": 7
+          },
+          "before": "5 ngày làm việc",
+          "after": "10 ngày làm việc"
+        }
+      ],
+      "original": "pairs/deadline-with-format/original.docx",
+      "modified": "pairs/deadline-with-format/modified.docx",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "9244a7816e43e0d54117911bf6b83accf27c70167609cc2ea4be066b7f993f60"
+      },
+      "ground_truth": "pairs/deadline-with-format/ground_truth.json"
+    },
+    {
+      "case_id": "deadline-after-resave",
+      "source_fixture": "text.docx",
+      "noise": "resave",
+      "noise_package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": []
+      },
+      "expected_content_events": [
+        {
+          "modified": "text.docx",
+          "change_type": "text_replacement",
+          "location": {
+            "body_paragraph_index": 7
+          },
+          "before": "5 ngày làm việc",
+          "after": "10 ngày làm việc"
+        }
+      ],
+      "original": "pairs/deadline-after-resave/original.docx",
+      "modified": "pairs/deadline-after-resave/modified.docx",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+      },
+      "ground_truth": "pairs/deadline-after-resave/ground_truth.json"
+    },
+    {
+      "case_id": "table-after-resave",
+      "source_fixture": "table.docx",
+      "noise": "resave",
+      "noise_package_delta": {
+        "added_parts": [],
+        "removed_parts": [],
+        "changed_parts": []
+      },
+      "expected_content_events": [
+        {
+          "modified": "table.docx",
+          "change_type": "table_cell_edit",
+          "location": {
+            "table_index": 0,
+            "row": 1,
+            "column": 2
+          },
+          "before": "12",
+          "after": "10"
+        }
+      ],
+      "original": "pairs/table-after-resave/original.docx",
+      "modified": "pairs/table-after-resave/modified.docx",
+      "raw_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "304911f6f789bdd90a700a8f9c6145ec80185ab9012c92b4ddfe55a7ebb405c8"
+      },
+      "ground_truth": "pairs/table-after-resave/ground_truth.json"
+    }
+  ],
+  "total_pairs": 22,
+  "comparator_checks": {
+    "status": "not_run",
+    "checked_pairs": 0
+  }
+}

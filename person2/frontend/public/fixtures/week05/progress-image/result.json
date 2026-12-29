@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "source": "fixture",
+  "analysis_id": "progress-image",
+  "documents": {
+    "original": {
+      "name": "original.docx",
+      "sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+    },
+    "modified": {
+      "name": "image.docx",
+      "sha256": "6a8f9696662020d69b0da3a2d6a4f793aaedbee6df934ca08e2d8ac4e0e592a5"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-001",
+      "original": {
+        "url": "./original-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "modified": {
+        "url": "./modified-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "6b2531c8ba0ac45e8fa06c7678db8e16ec139cad55dfa783adbd79a2ffab4380"
+      },
+      "difference": null
+    }
+  ],
+  "changes": [
+    {
+      "id": "progress-image-001",
+      "type": "image_replacement",
+      "title": "Biểu đồ thiết bị đạt yêu cầu",
+      "before": "15 thiết bị đạt yêu cầu",
+      "after": "8 thiết bị đạt yêu cầu",
+      "regions": [
+        {
+          "side": "original",
+          "page_id": "page-001",
+          "x": 0.14215686274509803,
+          "y": 0.38525390625,
+          "width": 0.2450980392156863,
+          "height": 0.031812263257575746
+        },
+        {
+          "side": "modified",
+          "page_id": "page-001",
+          "x": 0.14215686274509803,
+          "y": 0.38525390625,
+          "width": 0.2450980392156863,
+          "height": 0.031812263257575746
+        }
+      ]
+    }
+  ]
+}

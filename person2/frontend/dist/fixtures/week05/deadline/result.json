@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "source": "fixture",
+  "analysis_id": "deadline",
+  "documents": {
+    "original": {
+      "name": "original.docx",
+      "sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+    },
+    "modified": {
+      "name": "text.docx",
+      "sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-001",
+      "original": {
+        "url": "./original-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "modified": {
+        "url": "./modified-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "acebcb104b11a77ab49bc953cf63ba3514f37b136b3019839d3af2c3de6201ef"
+      },
+      "difference": null
+    }
+  ],
+  "changes": [
+    {
+      "id": "deadline-001",
+      "type": "text_replacement",
+      "title": "Thay thời hạn thực hiện",
+      "before": "5 ngày làm việc",
+      "after": "10 ngày làm việc",
+      "regions": [
+        {
+          "side": "original",
+          "page_id": "page-001",
+          "x": 0.49274280024509803,
+          "y": 0.42626953125,
+          "width": 0.12720205269607848,
+          "height": 0.02367424242424243
+        },
+        {
+          "side": "modified",
+          "page_id": "page-001",
+          "x": 0.49274280024509803,
+          "y": 0.42626953125,
+          "width": 0.13714001225490197,
+          "height": 0.02367424242424243
+        }
+      ]
+    }
+  ]
+}

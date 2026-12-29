@@ -1,0 +1,34 @@
+{
+  "schema_version": "0.1.0",
+  "source": "fixture",
+  "analysis_id": "unchanged",
+  "documents": {
+    "original": {
+      "name": "original.docx",
+      "sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+    },
+    "modified": {
+      "name": "original.docx",
+      "sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-001",
+      "original": {
+        "url": "./original-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "modified": {
+        "url": "./modified-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "difference": null
+    }
+  ],
+  "changes": []
+}

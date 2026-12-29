@@ -1,0 +1,42 @@
+{
+  "source": "week08_local_sqlite",
+  "analysis_id": "deadline",
+  "document_sha256": {
+    "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+    "modified": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+  },
+  "provenance": {
+    "schema_version": "1.0.0",
+    "document": {
+      "document_id": "fixture-deadline",
+      "title": "Biên bản nghiệm thu thiết bị",
+      "created_at": "2026-11-23T08:00:00.000000Z"
+    },
+    "versions": [
+      {
+        "version_id": "fixture-deadline-1",
+        "version_number": 1,
+        "parent_version_id": null,
+        "file_name": "original.docx",
+        "recorded_at": "2026-11-23T08:00:00.000000Z",
+        "raw_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "fingerprint": null,
+        "change_count": 0
+      },
+      {
+        "version_id": "fixture-deadline-2",
+        "version_number": 2,
+        "parent_version_id": "fixture-deadline-1",
+        "file_name": "text.docx",
+        "recorded_at": "2026-11-25T08:00:00.000000Z",
+        "raw_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3",
+        "fingerprint": null,
+        "change_count": 1
+      }
+    ],
+    "comparison": {
+      "original_version_id": "fixture-deadline-1",
+      "modified_version_id": "fixture-deadline-2"
+    }
+  }
+}

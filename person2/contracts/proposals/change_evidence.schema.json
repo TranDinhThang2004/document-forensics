@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChangeEvidence (Week 4 proposal)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "evidence_id", "source", "observation_type", "location", "values", "documents"],
+  "properties": {
+    "schema_version": {"const": "0.1.0"},
+    "evidence_id": {"$ref": "#/$defs/id"},
+    "change_event_id": {"$ref": "#/$defs/id"},
+    "source": {"enum": ["fixture_verification", "exact_diff"]},
+    "observation_type": {"$ref": "#/$defs/id"},
+    "unit": {"enum": ["twip", "point", "emu", "unicode_code_point"]},
+    "location": {
+      "oneOf": [
+        {"$ref": "#/$defs/story"}, {"$ref": "#/$defs/section"}, {"$ref": "#/$defs/numbering"},
+        {"$ref": "#/$defs/part"}, {"$ref": "#/$defs/relationship"}, {"$ref": "#/$defs/metadata"}
+      ]
+    },
+    "values": {
+      "type": "object", "additionalProperties": false, "required": ["original", "modified"],
+      "properties": {"original": {}, "modified": {}}
+    },
+    "documents": {
+      "type": "object", "additionalProperties": false, "required": ["original_sha256", "modified_sha256"],
+      "properties": {"original_sha256": {"$ref": "#/$defs/digest"}, "modified_sha256": {"$ref": "#/$defs/digest"}}
+    }
+  },
+  "if": {"properties": {"source": {"const": "exact_diff"}}},
+  "then": {"required": ["change_event_id"]},
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "index": {"type": "integer", "minimum": 0},
+    "digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "story": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "part", "story", "section_index", "paragraph_index"],
+      "properties": {
+        "kind": {"const": "story"}, "part": {"$ref": "#/$defs/id"},
+        "story": {"enum": ["header", "footer"]},
+        "section_index": {"$ref": "#/$defs/index"}, "paragraph_index": {"$ref": "#/$defs/index"}
+      }
+    },
+    "section": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "part", "section_index", "field"],
+      "properties": {
+        "kind": {"const": "section"}, "part": {"$ref": "#/$defs/id"},
+        "section_index": {"$ref": "#/$defs/index"}, "field": {"$ref": "#/$defs/id"}
+      }
+    },
+    "numbering": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "part", "num_id", "abstract_num_id", "level", "field"],
+      "properties": {
+        "kind": {"const": "numbering"}, "part": {"$ref": "#/$defs/id"},
+        "num_id": {"$ref": "#/$defs/id"}, "abstract_num_id": {"$ref": "#/$defs/id"},
+        "level": {"$ref": "#/$defs/index"}, "field": {"$ref": "#/$defs/id"}
+      }
+    },
+    "part": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "part"],
+      "properties": {"kind": {"const": "package_part"}, "part": {"$ref": "#/$defs/id"}}
+    },
+    "relationship": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "part", "relationship_id"],
+      "properties": {
+        "kind": {"const": "relationship"}, "part": {"$ref": "#/$defs/id"},
+        "relationship_id": {"$ref": "#/$defs/id"}
+      }
+    },
+    "metadata": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "part", "key"],
+      "properties": {
+        "kind": {"const": "metadata"}, "part": {"$ref": "#/$defs/id"},
+        "key": {"$ref": "#/$defs/id"}
+      }
+    }
+  }
+}

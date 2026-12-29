@@ -1,0 +1,149 @@
+[
+  {
+    "id": "vi-service-contract", "language": "vi", "category": "contract",
+    "title": "Hợp đồng bảo trì máy chiếu", "reference": "BT-04/2026",
+    "sections": [["Phạm vi dịch vụ", "Bên cung cấp vệ sinh quang học và kiểm tra cổng HDMI tại hai phòng học. Linh kiện thay thế cần báo giá riêng."], ["Thời hạn thanh toán", "Bên đặt dịch vụ thanh toán trong 15 ngày kể từ ngày ký biên bản nghiệm thu. Khoản giữ lại được đối soát ở kỳ kế tiếp."]],
+    "table": [["Hạng mục", "Đơn giá", "Số thiết bị"], ["Vệ sinh quang học", "450.000 đ", "8"], ["Kiểm tra tín hiệu", "120.000 đ", "8"]],
+    "text": ["text_replacement", "15 ngày", "45 ngày"]
+  },
+  {
+    "id": "vi-invoice", "language": "vi", "category": "invoice",
+    "title": "Bảng kê thanh toán vật tư thí nghiệm", "reference": "BK-018/2026",
+    "sections": [["Đối soát hóa đơn", "Vật tư được nhập theo phiếu kho VT-081. Ngày đến hạn thanh toán là 25/11/2026."], ["Chứng từ kèm theo", "Kế toán đối chiếu phiếu xuất kho, mã lô và lượng thực nhận trước khi hạch toán."]],
+    "table": [["Mã lô", "Vật tư", "Lượng", "Thành tiền"], ["GC-20", "Găng chống hóa chất", "20 hộp", "2.400.000 đ"], ["SN-03", "Ống thủy tinh", "60 chiếc", "900.000 đ"]],
+    "text": ["text_replacement", "25/11/2026", "25/10/2026"]
+  },
+  {
+    "id": "vi-water-report", "language": "vi", "category": "report",
+    "title": "Báo cáo vận hành hệ thống cấp nước", "reference": "VH-T11/2026",
+    "sections": [["Kết quả quan trắc", "Áp suất trung bình tại điểm đo cuối tuyến là 2,4 bar. Các điểm đo được lấy lúc 06 giờ trong năm ngày làm việc."], ["Khuyến nghị", "Tổ vận hành dự kiến kiểm tra van xả, sau đó theo dõi thêm khu vực phía đông trước khi điều chỉnh ngưỡng."]],
+    "table": [["Tuyến", "Mẫu hợp lệ", "Sự cố"], ["Đông", "14", "1"], ["Tây", "16", "0"], ["Bắc", "10", "0"]],
+    "visual": ["Tỷ lệ mẫu đạt yêu cầu tháng 11", 88],
+    "text": ["text_replacement", "2,4 bar", "1,4 bar"]
+  },
+  {
+    "id": "vi-access-notice", "language": "vi", "category": "administrative",
+    "title": "Thông báo kiểm soát ra vào kho", "reference": "TB-62/2026",
+    "sections": [["Quy định ra vào", "Khách không được vào kho ngoài giờ trực. Người phụ trách ca ghi nhận những trường hợp được cấp phép bằng văn bản."], ["Bàn giao ca", "Chìa khóa dự phòng được niêm phong và ghi số niêm phong vào sổ bàn giao mỗi tối."]],
+    "table": [["Cổng", "Ca trực"], ["Bắc", "06:00–14:00"], ["Nam", "14:00–22:00"]],
+    "text": ["text_deletion", "không ", ""]
+  },
+  {
+    "id": "vi-academic-record", "language": "vi", "category": "academic",
+    "title": "Phiếu tổng hợp kết quả thực hành", "reference": "TH-07/2026",
+    "sections": [["Điều kiện hoàn thành", "Sinh viên cần nộp báo cáo có xác nhận của giảng viên trước ngày khóa sổ."], ["Đối chiếu điểm", "Đợt bổ sung chỉ nhận hồ sơ do bộ môn chuyển sang. Kết quả được lưu theo mã nhóm học phần."]],
+    "table": [["Học phần", "Tín chỉ", "Điểm", "Trạng thái"], ["Đo lường", "2", "8,5", "Đạt"], ["Mạch số", "3", "7,0", "Đạt"]],
+    "text": ["text_insertion", "có xác nhận của giảng viên", " hoặc thư đồng ý của trợ giảng"]
+  },
+  {
+    "id": "vi-equipment-form", "language": "vi", "category": "form",
+    "title": "Phiếu bàn giao thiết bị mượn", "reference": "BG-12/2026",
+    "sections": [["Tình trạng tài sản", "Tủ chứa phụ kiện được bàn giao kèm 02 chìa dự phòng. Người nhận chụp lại tem kiểm định khi mở niêm phong."], ["Trả thiết bị", "Tổ trực đối chiếu phụ kiện theo danh mục và ghi nhận thiết bị hư hỏng trong lần kiểm kê cuối ca."]],
+    "table": [["Tài sản", "Mã nội bộ", "Tình trạng"], ["Bộ đo rung", "R-018", "Hoạt động"], ["Cáp cảm biến", "C-309", "Đủ bộ"]],
+    "visual": ["Tiến độ kiểm tra danh mục", 75],
+    "text": ["text_replacement", "02 chìa dự phòng", "01 chìa dự phòng"]
+  },
+  {
+    "id": "vi-procurement-contract", "language": "vi", "category": "contract",
+    "title": "Phụ lục cung cấp phụ tùng cơ khí", "reference": "PL-05/2026",
+    "sections": [["Lịch giao nhận", "Đơn hàng đợt hai giao tại kho phía Bắc. Hàng phải đi kèm danh sách mã lô và phiếu đo kích thước."], ["Bảo hành", "Thời hạn bảo hành là 24 tháng kể từ ngày bàn giao. Phụ tùng hao mòn theo định mức được kê riêng."]],
+    "table": [["Mã phụ tùng", "Quy cách", "Đợt 2"], ["BT-12", "Bu lông M12", "480"], ["PD-05", "Phớt chịu dầu", "32"]],
+    "text": ["text_replacement", "24 tháng", "6 tháng"]
+  },
+  {
+    "id": "vi-utility-invoice", "language": "vi", "category": "invoice",
+    "title": "Giấy báo tiền điện khu thực hành", "reference": "GD-711/2026",
+    "sections": [["Chỉ số kỳ này", "Công tơ được chốt vào cuối ca tối. Phí kiểm định 180.000 đ đã gồm trong mục dịch vụ."], ["Đối chiếu", "Khi phát hiện sai số, tổ quản trị đính kèm ảnh chỉ số công tơ và biên bản của hai bên."]],
+    "table": [["Điểm đo", "Kỳ trước", "Kỳ này"], ["DM-1", "9.651", "10.035"], ["DM-2", "4.103", "4.211"]],
+    "text": ["text_deletion", " đã gồm trong mục dịch vụ", ""]
+  },
+  {
+    "id": "vi-stock-report", "language": "vi", "category": "report",
+    "title": "Báo cáo kiểm kê tủ an toàn", "reference": "KK-03/2026",
+    "sections": [["Phương pháp", "Kiểm kê đối chiếu thẻ kho với bao bì nguyên vẹn. Các lô sắp hết hạn được đặt gần vị trí xuất trước."], ["Phát hiện", "Khu lưu trữ tạm được đánh dấu chờ kiểm định. Hàng chuyển khu phải có chữ ký của thủ kho."]],
+    "table": [["Khu vực", "Tổng số lô", "Chờ kiểm định"], ["A", "12", "2"], ["B", "7", "0"], ["Tạm", "4", "4"]],
+    "visual": ["Tỷ lệ lô đã kiểm định", 74],
+    "nested_note": "Niêm phong đối chiếu theo sổ khu tạm.",
+    "text": ["text_insertion", "chờ kiểm định", " đến hết tháng"]
+  },
+  {
+    "id": "vi-exam-notice", "language": "vi", "category": "administrative",
+    "title": "Thông báo điều chỉnh lịch thi thực hành", "reference": "LT-19/2026",
+    "sections": [["Lịch bổ sung", "Ca bù bắt đầu lúc 13:30 ngày 18/12/2026. Sinh viên mang theo phiếu xác nhận đổi ca."], ["Tổ chức phòng thi", "Danh sách ca thi được niêm yết tại tầng trệt. Túi đựng thiết bị cá nhân gửi tại bàn kiểm tra."]],
+    "table": [["Ca", "Phòng", "Sức chứa"], ["1", "P.204", "24"], ["2", "P.207", "20"]],
+    "text": ["text_replacement", "13:30", "15:30"]
+  },
+  {
+    "id": "en-hosting-contract", "language": "en", "category": "contract",
+    "title": "Managed archive hosting agreement", "reference": "MH-22-26",
+    "sections": [["Service availability", "Scheduled maintenance is limited to the Sunday window. The provider issues an advance notice through the service desk."], ["Termination", "The customer can terminate with 30 calendar days of notice. Export requests are fulfilled before credentials are revoked."]],
+    "table": [["Tier", "Retention", "Support"], ["Warm", "12 months", "Business hours"], ["Cold", "36 months", "Next business day"]],
+    "text": ["text_replacement", "30 calendar days", "10 calendar days"]
+  },
+  {
+    "id": "en-freight-invoice", "language": "en", "category": "invoice",
+    "title": "Freight consolidation invoice", "reference": "FC-0042",
+    "sections": [["Billing scope", "The invoice covers the consolidated road leg. Customs clearance is billed separately by the destination broker."], ["Settlement", "The finance team releases payment after proof of delivery has been matched to the pallet count."]],
+    "table": [["Consignment", "Pallets", "Weight", "Charge"], ["DX-18", "3", "420 kg", "USD 490"], ["DX-21", "2", "280 kg", "USD 330"]],
+    "merge_header": "Consolidated shipments",
+    "text": ["text_insertion", "proof of delivery", " or a carrier email"]
+  },
+  {
+    "id": "en-energy-report", "language": "en", "category": "report",
+    "title": "Quarterly energy performance review", "reference": "EP-Q3-26",
+    "sections": [["Measurement basis", "The team reports normalized consumption against occupied floor area. Lighting and test rigs use separate meters."], ["Main finding", "Peak demand declined by 6.5% after the cooling schedule was staggered. The result excludes the calibration period."]],
+    "table": [["Area", "Baseline kWh", "Quarter kWh"], ["Workshop", "4190", "4010"], ["Archive", "1640", "1665"], ["Offices", "8300", "7820"]],
+    "visual": ["Percentage of metering intervals accepted", 96],
+    "text": ["text_replacement", "6.5%", "16.5%"]
+  },
+  {
+    "id": "en-travel-policy", "language": "en", "category": "administrative",
+    "title": "Travel reimbursement circular", "reference": "FIN-C12",
+    "sections": [["Receipt rules", "Reimbursement is not available for privately arranged upgrades. A single shared receipt may be allocated across approved travelers."], ["Submission", "Claimants send itemized receipts with the trip authorization code before the monthly close."]],
+    "table": [["Expense", "Evidence"], ["Rail ticket", "Ticket receipt"], ["Lodging", "Itemized folio"], ["Parking", "Machine receipt"]],
+    "text": ["text_deletion", "not ", ""]
+  },
+  {
+    "id": "en-lab-record", "language": "en", "category": "academic",
+    "title": "Laboratory competency record", "reference": "LC-R16",
+    "sections": [["Practical assessment", "The candidate demonstrated safe isolation and used a calibrated probe. The second observation was completed under supervision."], ["Decision", "The recommended grade is provisional pending the safety checklist. Revised grades take effect after moderation."]],
+    "table": [["Skill", "Attempt", "Rating"], ["Lockout", "1", "Meets"], ["Probe use", "2", "Meets"], ["Logging", "1", "Review"]],
+    "text": ["text_deletion", " pending the safety checklist", ""]
+  },
+  {
+    "id": "en-consent-form", "language": "en", "category": "form",
+    "title": "Workshop photography consent form", "reference": "WF-C09",
+    "sections": [["Consent scope", "The participant permits use in the internal workshop archive. Permission may be withdrawn before publication."], ["Record handling", "The coordinator records approval by workshop code and retains the form for one academic term."]],
+    "table": [["Use", "Choice"], ["Internal archive", "Permitted"], ["External publicity", "Declined"]],
+    "text": ["text_insertion", "internal workshop archive", " and public newsletter"]
+  },
+  {
+    "id": "en-supplier-contract", "language": "en", "category": "contract",
+    "title": "Supplier quality addendum", "reference": "QA-A07",
+    "sections": [["Batch acceptance", "The buyer inspects the first delivery against the reference specimen. A batch is accepted only after the sampling sheet is complete."], ["Defect reporting", "The supplier must acknowledge a defect notice within 2 working days. A corrective action report follows after the root cause review."]],
+    "table": [["Defect grade", "Action", "Sample"], ["Critical", "Hold", "All units"], ["Major", "Review", "12 units"]],
+    "text": ["text_replacement", "2 working days", "5 working days"]
+  },
+  {
+    "id": "en-grant-report", "language": "en", "category": "report",
+    "title": "Grant expenditure monitoring note", "reference": "GR-M04",
+    "sections": [["Reporting period", "This note covers eligible expenditure through 31 October 2026. The equipment line remains subject to asset registration."], ["Controls", "The grant officer flags unmatched transactions for the next reconciliation. Supporting approvals are filed by budget code."]],
+    "table": [["Budget code", "Allocated", "Spent"], ["A-01", "USD 8000", "USD 5100"], ["B-02", "USD 4200", "USD 2600"], ["C-03", "USD 1600", "USD 1100"]],
+    "visual": ["Share of transactions reconciled", 82],
+    "text": ["text_replacement", "31 October 2026", "30 September 2026"]
+  },
+  {
+    "id": "en-shift-notice", "language": "en", "category": "administrative",
+    "title": "Site security shift handover notice", "reference": "SS-H31",
+    "sections": [["Handover", "The duty supervisor reviews the visitor log at 19:00. Unreturned visitor passes are recorded in the exception register."], ["Escalation", "The east gate remains closed unless the facilities desk authorizes access. Emergency egress stays available."]],
+    "table": [["Post", "From", "To"], ["Main desk", "07:00", "19:00"], ["East patrol", "10:00", "18:00"]],
+    "text": ["text_insertion", "facilities desk authorizes access", " by radio"]
+  },
+  {
+    "id": "en-course-record", "language": "en", "category": "academic",
+    "title": "Course transfer credit decision", "reference": "TC-D08",
+    "sections": [["Evidence reviewed", "The panel reviewed the transcript and syllabus for two modules. The applied project was considered separately."], ["Decision", "The panel awards 3 credits toward the elective requirement. The core requirement remains open for the next review."]],
+    "table": [["Module", "Hours", "Mapping"], ["Applied statistics", "45", "Elective"], ["Field placement", "60", "Pending"]],
+    "text": ["text_replacement", "3 credits", "6 credits"]
+  }
+]

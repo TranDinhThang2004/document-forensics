@@ -1,0 +1,12 @@
+{
+  "fixture_viewer": "passed",
+  "filters": "passed",
+  "multipage_navigation": "passed",
+  "empty_and_invalid_input": "passed",
+  "mobile_no_horizontal_overflow": "passed",
+  "analyze_transport_contract_with_browser_interception": "passed",
+  "screenshots": [
+    "desktop.png",
+    "mobile.png"
+  ]
+}

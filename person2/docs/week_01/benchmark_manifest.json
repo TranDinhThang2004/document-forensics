@@ -1,0 +1,287 @@
+{
+  "schema_version": "0.1.0",
+  "purpose": "generator_runtime_benchmark",
+  "template_id": "week01-acceptance-record-vi-en",
+  "source_id": "original_synthetic",
+  "workload_sha256": "4383612f3c6c4aaaba3efdd62e0c87d1a18f8c31325dcb6e754756a181d8809d",
+  "pair_count": 30,
+  "unique_modified_document_count": 3,
+  "repeated_modified_document_count": 27,
+  "counts_by_change_type": {
+    "text_replacement": 10,
+    "text_insertion": 10,
+    "text_deletion": 10
+  },
+  "pairs": [
+    {
+      "pair_id": "pair-0001",
+      "case_index": 0,
+      "seed": 17,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0001/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0002",
+      "case_index": 1,
+      "seed": 17,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0002/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0003",
+      "case_index": 2,
+      "seed": 17,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0003/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0004",
+      "case_index": 0,
+      "seed": 18,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0004/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0005",
+      "case_index": 1,
+      "seed": 18,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0005/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0006",
+      "case_index": 2,
+      "seed": 18,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0006/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0007",
+      "case_index": 0,
+      "seed": 19,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0007/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0008",
+      "case_index": 1,
+      "seed": 19,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0008/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0009",
+      "case_index": 2,
+      "seed": 19,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0009/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0010",
+      "case_index": 0,
+      "seed": 20,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0010/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0011",
+      "case_index": 1,
+      "seed": 20,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0011/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0012",
+      "case_index": 2,
+      "seed": 20,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0012/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0013",
+      "case_index": 0,
+      "seed": 21,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0013/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0014",
+      "case_index": 1,
+      "seed": 21,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0014/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0015",
+      "case_index": 2,
+      "seed": 21,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0015/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0016",
+      "case_index": 0,
+      "seed": 22,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0016/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0017",
+      "case_index": 1,
+      "seed": 22,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0017/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0018",
+      "case_index": 2,
+      "seed": 22,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0018/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0019",
+      "case_index": 0,
+      "seed": 23,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0019/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0020",
+      "case_index": 1,
+      "seed": 23,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0020/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0021",
+      "case_index": 2,
+      "seed": 23,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0021/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0022",
+      "case_index": 0,
+      "seed": 24,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0022/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0023",
+      "case_index": 1,
+      "seed": 24,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0023/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0024",
+      "case_index": 2,
+      "seed": 24,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0024/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0025",
+      "case_index": 0,
+      "seed": 25,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0025/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0026",
+      "case_index": 1,
+      "seed": 25,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0026/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0027",
+      "case_index": 2,
+      "seed": 25,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0027/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    },
+    {
+      "pair_id": "pair-0028",
+      "case_index": 0,
+      "seed": 26,
+      "change_type": "text_replacement",
+      "ground_truth": "pairs/pair-0028/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+    },
+    {
+      "pair_id": "pair-0029",
+      "case_index": 1,
+      "seed": 26,
+      "change_type": "text_insertion",
+      "ground_truth": "pairs/pair-0029/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "4743a529946238684c5c35d0b3c986405315e3ecd500cbdf963c05ee22c2e7c2"
+    },
+    {
+      "pair_id": "pair-0030",
+      "case_index": 2,
+      "seed": 26,
+      "change_type": "text_deletion",
+      "ground_truth": "pairs/pair-0030/ground_truth.json",
+      "original_sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+      "modified_sha256": "364b260a1dbe8dc019ff62e135ae7229a9b5cd3c0fe494e9d46d0be8961026e5"
+    }
+  ]
+}

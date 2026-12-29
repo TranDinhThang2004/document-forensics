@@ -1,0 +1,17 @@
+{
+  "source": "week06_local_inference",
+  "analysis_id": "deadline",
+  "document_sha256": {
+    "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+    "modified": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+  },
+  "event_id": "deadline-001",
+  "semantic": {
+    "status": "scored",
+    "label": "HIGH",
+    "method": "context_logistic",
+    "model_version": "1.0.0",
+    "similarity": 0.6486098766326904,
+    "context_similarity": 0.6486098766326904
+  }
+}

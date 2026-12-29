@@ -1,0 +1,90 @@
+{
+  "status": "incomplete",
+  "schema_sha256": "e3a7c84c3c1a71bbb6ad60a71b4e9f06147c22bdfa895b20b0175b6207983ea2",
+  "expected": 20,
+  "valid": 0,
+  "invalid": 0,
+  "missing": 20,
+  "results": [
+    {
+      "template_id": "vi-service-contract",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-invoice",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-water-report",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-access-notice",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-academic-record",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-equipment-form",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-procurement-contract",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-utility-invoice",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-stock-report",
+      "status": "missing"
+    },
+    {
+      "template_id": "vi-exam-notice",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-hosting-contract",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-freight-invoice",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-energy-report",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-travel-policy",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-lab-record",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-consent-form",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-supplier-contract",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-grant-report",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-shift-notice",
+      "status": "missing"
+    },
+    {
+      "template_id": "en-course-record",
+      "status": "missing"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "model_version": "1.0.0",
+  "threshold": 0.681205169969744,
+  "feature_names": [
+    "text_events",
+    "sensitive_text_events",
+    "table_events",
+    "format_events",
+    "structure_events",
+    "image_media_events",
+    "image_layout_events",
+    "multi_family_count",
+    "change_density"
+  ],
+  "sklearn_version": "1.8.0",
+  "model_sha256": "b94e964c45135f95239a105c65b0263bfde7dda59c4d8f8d61af51605822e004",
+  "config_sha256": "2374be5ec20080a22c71da41e91d3751df7dad6d8be8cb7f16936b8a495853e6",
+  "dataset_sha256": "847e5014c4096c9fcf1bce56e7900922e79e977245e56194ceb175b1e2e79978",
+  "seed": 71
+}

@@ -1,0 +1,6 @@
+{
+  "policy_version": "0.1.0",
+  "stable": ["title", "subject", "creator", "keywords", "description", "category", "content_status", "identifier", "language", "version"],
+  "volatile": ["created", "modified", "last_printed", "last_modified_by", "revision"],
+  "timestamps": ["created", "modified", "last_printed"]
+}

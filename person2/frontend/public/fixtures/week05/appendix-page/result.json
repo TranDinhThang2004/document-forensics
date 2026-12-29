@@ -1,0 +1,76 @@
+{
+  "schema_version": "0.1.0",
+  "source": "fixture",
+  "analysis_id": "appendix-page",
+  "documents": {
+    "original": {
+      "name": "original.docx",
+      "sha256": "aed312d34b9d9461a6f9fd5aca493e89861c1f5a919cb61f22127fe4d82ea12f"
+    },
+    "modified": {
+      "name": "modified.docx",
+      "sha256": "2c24b7591d1cdded70daaf8b2f7d0e53c2fbb262f7980fb3f0095018d0b87f75"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-001",
+      "original": {
+        "url": "./original-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "modified": {
+        "url": "./modified-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "difference": null
+    },
+    {
+      "id": "page-002",
+      "original": {
+        "url": "./original-002.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "484737e587c9a84dbc2626febc950c2acbec98f469c8c6f5d12e81e6d34af281"
+      },
+      "modified": {
+        "url": "./modified-002.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "6a3beb000962acf16dbabee5bfe081e0545ff608c6825f38cb4d86e846a63244"
+      },
+      "difference": null
+    }
+  ],
+  "changes": [
+    {
+      "id": "appendix-page-001",
+      "type": "text_replacement",
+      "title": "Mã biên bản hiệu chuẩn",
+      "before": "AR-15",
+      "after": "AR-51",
+      "regions": [
+        {
+          "side": "original",
+          "page_id": "page-002",
+          "x": 0.39437806372549017,
+          "y": 0.1377544981060606,
+          "width": 0.05759803921568629,
+          "height": 0.02367424242424243
+        },
+        {
+          "side": "modified",
+          "page_id": "page-002",
+          "x": 0.39437806372549017,
+          "y": 0.1377544981060606,
+          "width": 0.05759803921568629,
+          "height": 0.02367424242424243
+        }
+      ]
+    }
+  ]
+}

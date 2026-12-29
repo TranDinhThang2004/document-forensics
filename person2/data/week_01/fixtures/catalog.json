@@ -1,0 +1,63 @@
+{
+  "template_id": "week01-acceptance-record-vi-en",
+  "source": "original_synthetic",
+  "language": [
+    "vi",
+    "en"
+  ],
+  "original": "original.docx",
+  "cases": [
+    {
+      "modified": "original.docx",
+      "change_type": "unchanged"
+    },
+    {
+      "modified": "text.docx",
+      "change_type": "text_replacement",
+      "location": {
+        "body_paragraph_index": 7
+      },
+      "before": "5 ngày làm việc",
+      "after": "10 ngày làm việc"
+    },
+    {
+      "modified": "table.docx",
+      "change_type": "table_cell_edit",
+      "location": {
+        "table_index": 0,
+        "row": 1,
+        "column": 2
+      },
+      "before": "12",
+      "after": "10"
+    },
+    {
+      "modified": "style.docx",
+      "change_type": "run_formatting",
+      "location": {
+        "body_paragraph_index": 8,
+        "run_index": 0
+      },
+      "before": {
+        "direct_bold": null
+      },
+      "after": {
+        "direct_bold": true
+      }
+    },
+    {
+      "modified": "image.docx",
+      "change_type": "image_replacement",
+      "location": {
+        "body_paragraph_index": 6,
+        "image_index": 0
+      },
+      "before": {
+        "accepted_items": 15
+      },
+      "after": {
+        "accepted_items": 8
+      }
+    }
+  ]
+}

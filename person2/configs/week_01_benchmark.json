@@ -1,0 +1,9 @@
+{
+  "template_id": "week01-acceptance-record-vi-en",
+  "source_id": "original_synthetic",
+  "cases": [
+    {"operation": "text_replacement", "anchor": "5 ngày làm việc", "text": "10 ngày làm việc"},
+    {"operation": "text_insertion", "anchor": "hiệu chuẩn", "text": " tại phòng thực hành"},
+    {"operation": "text_deletion", "anchor": " tại phòng thực hành"}
+  ]
+}

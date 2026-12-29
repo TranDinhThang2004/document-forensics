@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Fingerprint component observations from the forensics engine",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["cases"],
+  "properties": {
+    "cases": {
+      "type": "array",
+      "items": {
+        "type": "object", "additionalProperties": false, "required": ["case_id", "original", "modified"],
+        "properties": {
+          "case_id": {"type": "string", "minLength": 1},
+          "original": {"$ref": "#/$defs/snapshot"}, "modified": {"$ref": "#/$defs/snapshot"}
+        }
+      }
+    }
+  },
+  "$defs": {
+    "snapshot": {
+      "type": "object", "additionalProperties": false, "required": ["raw_sha256", "fingerprint"],
+      "properties": {
+        "raw_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "fingerprint": {"$ref": "./provenance_history.v1.schema.json#/$defs/fingerprint"}
+      }
+    }
+  }
+}

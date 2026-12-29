@@ -1,0 +1,42 @@
+[
+  {
+    "id": "deadline",
+    "name": "Thay thời hạn hiệu chuẩn",
+    "file": "text.docx",
+    "title": "Thay thời hạn thực hiện",
+    "locator": {"kind": "paragraph", "original": "5 ngày làm việc", "modified": "10 ngày làm việc"}
+  },
+  {
+    "id": "inventory",
+    "name": "Sửa số lượng trong bảng",
+    "file": "table.docx",
+    "title": "Số lượng đã giao",
+    "locator": {"kind": "cell", "table": 0, "row": 1, "column": 2}
+  },
+  {
+    "id": "progress-image",
+    "name": "Thay ảnh tiến độ",
+    "file": "image.docx",
+    "title": "Biểu đồ thiết bị đạt yêu cầu",
+    "locator": {"kind": "image", "index": 0}
+  },
+  {
+    "id": "bold-status",
+    "name": "Đổi định dạng trạng thái",
+    "file": "style.docx",
+    "title": "In đậm trạng thái nghiệm thu",
+    "locator": {
+      "kind": "paragraph",
+      "original": "Acceptance status: conditional pending calibration.",
+      "modified": "Acceptance status: conditional pending calibration."
+    }
+  },
+  {"id": "unchanged", "name": "Đối chứng không thay đổi", "file": "original.docx"},
+  {
+    "id": "appendix-page",
+    "name": "Sửa mã ở trang phụ lục",
+    "external_pair": true,
+    "title": "Mã biên bản hiệu chuẩn",
+    "locator": {"kind": "paragraph", "original": "AR-15", "modified": "AR-51"}
+  }
+]

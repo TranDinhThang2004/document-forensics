@@ -1,0 +1,304 @@
+{
+  "source": "week07_local_inference",
+  "results": [
+    {
+      "analysis_id": "deadline",
+      "document_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "2b923257e33b075fcffea207f96ef00a8e8a5c79bf633556b51e5d053533bee3"
+      },
+      "risk": {
+        "status": "scored",
+        "score": 15.888889,
+        "severity": "LOW",
+        "policy_version": "1.0.0",
+        "method": "weighted_rules",
+        "unsupported_event_count": 0,
+        "contributions": [
+          {
+            "feature": "sensitive_text_events",
+            "label": "Thay đổi số hoặc phủ định",
+            "reason": "Số và phủ định có thể ảnh hưởng điều khoản, nên cần đọc ngữ cảnh.",
+            "observed": 1.0,
+            "cap": 2,
+            "weight": 18,
+            "points": 9.0,
+            "event_ids": [
+              "deadline-001"
+            ]
+          },
+          {
+            "feature": "text_events",
+            "label": "Thay đổi văn bản",
+            "reason": "Đo phạm vi chữ thay đổi. Chỉnh sửa thông thường cũng tạo tín hiệu này.",
+            "observed": 1.0,
+            "cap": 3,
+            "weight": 14,
+            "points": 4.666666666666666,
+            "event_ids": [
+              "deadline-001"
+            ]
+          },
+          {
+            "feature": "change_density",
+            "label": "Mật độ thay đổi",
+            "reason": "Tính số sự kiện hỗ trợ trên số đoạn thân tài liệu gốc.",
+            "observed": 0.1111111111111111,
+            "cap": 0.4,
+            "weight": 8,
+            "points": 2.222222222222222,
+            "event_ids": [
+              "deadline-001"
+            ]
+          }
+        ],
+        "anomaly": {
+          "status": "scored",
+          "method": "isolation_forest",
+          "model_version": "1.0.0",
+          "score": 0.6075244595909789,
+          "threshold": 0.681205169969744,
+          "flagged": false,
+          "experimental": true
+        }
+      }
+    },
+    {
+      "analysis_id": "inventory",
+      "document_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "304911f6f789bdd90a700a8f9c6145ec80185ab9012c92b4ddfe55a7ebb405c8"
+      },
+      "risk": {
+        "status": "scored",
+        "score": 7.222222,
+        "severity": "LOW",
+        "policy_version": "1.0.0",
+        "method": "weighted_rules",
+        "unsupported_event_count": 0,
+        "contributions": [
+          {
+            "feature": "table_events",
+            "label": "Thay đổi ô bảng",
+            "reason": "Ô bảng có thể chứa số liệu hoặc trạng thái đối chiếu cần rà lại.",
+            "observed": 1.0,
+            "cap": 2,
+            "weight": 10,
+            "points": 5.0,
+            "event_ids": [
+              "inventory-001"
+            ]
+          },
+          {
+            "feature": "change_density",
+            "label": "Mật độ thay đổi",
+            "reason": "Tính số sự kiện hỗ trợ trên số đoạn thân tài liệu gốc.",
+            "observed": 0.1111111111111111,
+            "cap": 0.4,
+            "weight": 8,
+            "points": 2.222222222222222,
+            "event_ids": [
+              "inventory-001"
+            ]
+          }
+        ],
+        "anomaly": {
+          "status": "scored",
+          "method": "isolation_forest",
+          "model_version": "1.0.0",
+          "score": 0.5662864136302643,
+          "threshold": 0.681205169969744,
+          "flagged": false,
+          "experimental": true
+        }
+      }
+    },
+    {
+      "analysis_id": "progress-image",
+      "document_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "6a8f9696662020d69b0da3a2d6a4f793aaedbee6df934ca08e2d8ac4e0e592a5"
+      },
+      "risk": {
+        "status": "scored",
+        "score": 17.222222,
+        "severity": "LOW",
+        "policy_version": "1.0.0",
+        "method": "weighted_rules",
+        "unsupported_event_count": 0,
+        "contributions": [
+          {
+            "feature": "image_media_events",
+            "label": "Thay đổi nội dung ảnh",
+            "reason": "Bytes ảnh thay đổi có thể tác động đến hình ảnh dùng để đối chiếu.",
+            "observed": 1.0,
+            "cap": 1,
+            "weight": 15,
+            "points": 15.0,
+            "event_ids": [
+              "progress-image-001"
+            ]
+          },
+          {
+            "feature": "change_density",
+            "label": "Mật độ thay đổi",
+            "reason": "Tính số sự kiện hỗ trợ trên số đoạn thân tài liệu gốc.",
+            "observed": 0.1111111111111111,
+            "cap": 0.4,
+            "weight": 8,
+            "points": 2.222222222222222,
+            "event_ids": [
+              "progress-image-001"
+            ]
+          }
+        ],
+        "anomaly": {
+          "status": "scored",
+          "method": "isolation_forest",
+          "model_version": "1.0.0",
+          "score": 0.6210352771757117,
+          "threshold": 0.681205169969744,
+          "flagged": false,
+          "experimental": true
+        }
+      }
+    },
+    {
+      "analysis_id": "bold-status",
+      "document_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "b4324c015e564de9df235078978ad764bddba50f57dc141751683af3b3db623a"
+      },
+      "risk": {
+        "status": "scored",
+        "score": 5.222222,
+        "severity": "LOW",
+        "policy_version": "1.0.0",
+        "method": "weighted_rules",
+        "unsupported_event_count": 0,
+        "contributions": [
+          {
+            "feature": "format_events",
+            "label": "Thay đổi định dạng",
+            "reason": "Định dạng đổi cách trình bày và đôi khi ảnh hưởng khả năng đọc.",
+            "observed": 1.0,
+            "cap": 2,
+            "weight": 6,
+            "points": 3.0,
+            "event_ids": [
+              "bold-status-001"
+            ]
+          },
+          {
+            "feature": "change_density",
+            "label": "Mật độ thay đổi",
+            "reason": "Tính số sự kiện hỗ trợ trên số đoạn thân tài liệu gốc.",
+            "observed": 0.1111111111111111,
+            "cap": 0.4,
+            "weight": 8,
+            "points": 2.222222222222222,
+            "event_ids": [
+              "bold-status-001"
+            ]
+          }
+        ],
+        "anomaly": {
+          "status": "scored",
+          "method": "isolation_forest",
+          "model_version": "1.0.0",
+          "score": 0.5563307883751886,
+          "threshold": 0.681205169969744,
+          "flagged": false,
+          "experimental": true
+        }
+      }
+    },
+    {
+      "analysis_id": "unchanged",
+      "document_sha256": {
+        "original": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77",
+        "modified": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+      },
+      "risk": {
+        "status": "scored",
+        "score": 0.0,
+        "severity": "LOW",
+        "policy_version": "1.0.0",
+        "method": "weighted_rules",
+        "unsupported_event_count": 0,
+        "contributions": [],
+        "anomaly": {
+          "status": "scored",
+          "method": "isolation_forest",
+          "model_version": "1.0.0",
+          "score": 0.5278713168883136,
+          "threshold": 0.681205169969744,
+          "flagged": false,
+          "experimental": true
+        }
+      }
+    },
+    {
+      "analysis_id": "appendix-page",
+      "document_sha256": {
+        "original": "aed312d34b9d9461a6f9fd5aca493e89861c1f5a919cb61f22127fe4d82ea12f",
+        "modified": "2c24b7591d1cdded70daaf8b2f7d0e53c2fbb262f7980fb3f0095018d0b87f75"
+      },
+      "risk": {
+        "status": "scored",
+        "score": 15.205128,
+        "severity": "LOW",
+        "policy_version": "1.0.0",
+        "method": "weighted_rules",
+        "unsupported_event_count": 0,
+        "contributions": [
+          {
+            "feature": "sensitive_text_events",
+            "label": "Thay đổi số hoặc phủ định",
+            "reason": "Số và phủ định có thể ảnh hưởng điều khoản, nên cần đọc ngữ cảnh.",
+            "observed": 1.0,
+            "cap": 2,
+            "weight": 18,
+            "points": 9.0,
+            "event_ids": [
+              "appendix-page-001"
+            ]
+          },
+          {
+            "feature": "text_events",
+            "label": "Thay đổi văn bản",
+            "reason": "Đo phạm vi chữ thay đổi. Chỉnh sửa thông thường cũng tạo tín hiệu này.",
+            "observed": 1.0,
+            "cap": 3,
+            "weight": 14,
+            "points": 4.666666666666666,
+            "event_ids": [
+              "appendix-page-001"
+            ]
+          },
+          {
+            "feature": "change_density",
+            "label": "Mật độ thay đổi",
+            "reason": "Tính số sự kiện hỗ trợ trên số đoạn thân tài liệu gốc.",
+            "observed": 0.07692307692307693,
+            "cap": 0.4,
+            "weight": 8,
+            "points": 1.5384615384615385,
+            "event_ids": [
+              "appendix-page-001"
+            ]
+          }
+        ],
+        "anomaly": {
+          "status": "scored",
+          "method": "isolation_forest",
+          "model_version": "1.0.0",
+          "score": 0.6014923864628149,
+          "threshold": 0.681205169969744,
+          "flagged": false,
+          "experimental": true
+        }
+      }
+    }
+  ]
+}

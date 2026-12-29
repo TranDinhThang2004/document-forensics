@@ -1,0 +1,20 @@
+{
+  "sha256": "07d6d423fac79579730f656debc2be6c516e7a582a5933bcdc5b485bd388d156",
+  "rows": 1440,
+  "per_split": {
+    "train": 720,
+    "validation": 180,
+    "test": 540
+  },
+  "profiles": 24,
+  "intents": 720,
+  "layouts": {
+    "simulation": 1260,
+    "public_with_simulated_appendix": 180
+  },
+  "labels": {
+    "LOW": 480,
+    "MEDIUM": 480,
+    "HIGH": 480
+  }
+}

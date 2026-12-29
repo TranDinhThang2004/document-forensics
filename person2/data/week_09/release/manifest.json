@@ -1,0 +1,131 @@
+{
+  "schema_version": "1.0.0",
+  "scope": "synthetic",
+  "tasks": {
+    "semantic": {
+      "source_index": "changes.jsonl",
+      "source_index_sha256": "b927a477c0e3e5c86f88ed7d039edb425f3950ac55283cf06fadedc2ce3759d2",
+      "source_manifest_sha256": "9ebd607dc4c16f94fd8e8e945ddceabdc55d7eaf2abdfd7f6e97ea1b27501bd8",
+      "source_version": "0.1.0",
+      "splits": {
+        "train": {
+          "path": "semantic-train.json",
+          "sha256": "f352c51ff5cd9019dc008ed7a78bb08ae6b9583e1090df4720117ac4da02c7f2",
+          "count": 360,
+          "templates": [
+            "en-energy-report",
+            "en-hosting-contract",
+            "en-lab-record",
+            "en-shift-notice",
+            "en-supplier-contract",
+            "en-travel-policy",
+            "vi-academic-record",
+            "vi-access-notice",
+            "vi-exam-notice",
+            "vi-procurement-contract",
+            "vi-service-contract",
+            "vi-utility-invoice"
+          ],
+          "labels": {
+            "HIGH": 120,
+            "LOW": 120,
+            "MEDIUM": 120
+          }
+        },
+        "validation": {
+          "path": "semantic-validation.json",
+          "sha256": "38043eb850aed2b995eff78180faf3e7458c72519bf70deb6d03d8340f8463a0",
+          "count": 120,
+          "templates": [
+            "en-consent-form",
+            "en-grant-report",
+            "vi-equipment-form",
+            "vi-invoice"
+          ],
+          "labels": {
+            "HIGH": 40,
+            "LOW": 40,
+            "MEDIUM": 40
+          }
+        },
+        "test": {
+          "path": "semantic-test.json",
+          "sha256": "212c36b4d778ab64e0718a875a50e2da8962393373ed350c71c9bc8985901604",
+          "count": 120,
+          "templates": [
+            "en-course-record",
+            "en-freight-invoice",
+            "vi-stock-report",
+            "vi-water-report"
+          ],
+          "labels": {
+            "HIGH": 40,
+            "LOW": 40,
+            "MEDIUM": 40
+          }
+        }
+      }
+    },
+    "anomaly": {
+      "source_index": "features.jsonl",
+      "source_index_sha256": "847e5014c4096c9fcf1bce56e7900922e79e977245e56194ceb175b1e2e79978",
+      "source_manifest_sha256": "338c80d81c0c290bc0ed06f378468267f9eaccdc2d6f66c789f7137d71048eef",
+      "source_version": "1.0.0",
+      "splits": {
+        "train": {
+          "path": "anomaly-train.json",
+          "sha256": "3fc590a1e7f14e80c073b958125f4c8aeef7d4b404f7d99b86d677c671c35c16",
+          "count": 144,
+          "templates": [
+            "en-energy-report",
+            "en-hosting-contract",
+            "en-lab-record",
+            "en-shift-notice",
+            "en-supplier-contract",
+            "en-travel-policy",
+            "vi-academic-record",
+            "vi-access-notice",
+            "vi-exam-notice",
+            "vi-procurement-contract",
+            "vi-service-contract",
+            "vi-utility-invoice"
+          ],
+          "labels": {
+            "normal": 72,
+            "tampered": 72
+          }
+        },
+        "validation": {
+          "path": "anomaly-validation.json",
+          "sha256": "36d97b2e4e830d4e4f8313f94832e4fb1d877521fa0396dff080137fc0c9bc37",
+          "count": 48,
+          "templates": [
+            "en-consent-form",
+            "en-grant-report",
+            "vi-equipment-form",
+            "vi-invoice"
+          ],
+          "labels": {
+            "normal": 24,
+            "tampered": 24
+          }
+        },
+        "test": {
+          "path": "anomaly-test.json",
+          "sha256": "f6e16e69129e189ed26be5fbd3ab1365ab5c562d2b442cbc3c639234057827b6",
+          "count": 48,
+          "templates": [
+            "en-course-record",
+            "en-freight-invoice",
+            "vi-stock-report",
+            "vi-water-report"
+          ],
+          "labels": {
+            "normal": 24,
+            "tampered": 24
+          }
+        }
+      }
+    }
+  }
+}

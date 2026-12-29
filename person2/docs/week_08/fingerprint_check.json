@@ -1,0 +1,90 @@
+{
+  "status": "incomplete",
+  "raw_verified": 16,
+  "expected": 16,
+  "passed": 0,
+  "failed": 0,
+  "missing": 16,
+  "cases": [
+    {
+      "case_id": "same-file",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "file-renamed",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "zip-repacked",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "volatile-author",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "volatile-timestamp",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "volatile-revision",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "text-content",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "table-content",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "direct-format",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "media-replaced",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "geometry-only",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "relationship-renamed",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "package-added",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "section-margin",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "numbering-edited",
+      "status": "missing",
+      "errors": []
+    },
+    {
+      "case_id": "header-text",
+      "status": "missing",
+      "errors": []
+    }
+  ]
+}

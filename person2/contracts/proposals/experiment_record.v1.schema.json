@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Synthetic evaluation experiment record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version", "run_id", "task", "scope", "environment", "counts_by_split",
+    "dataset_index_sha256", "release_manifest_sha256", "metrics_sha256", "model_sha256",
+    "config_sha256", "test_metrics"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "run_id": {"type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)+$"},
+    "task": {"enum": ["semantic", "anomaly"]},
+    "scope": {"enum": ["held_out_synthetic_templates", "held_out_synthetic_authorization_workflows"]},
+    "environment": {"type": "object", "required": ["python"], "additionalProperties": {"type": "string"}},
+    "counts_by_split": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["train", "validation", "test"],
+      "properties": {
+        "train": {"type": "integer", "minimum": 1},
+        "validation": {"type": "integer", "minimum": 1},
+        "test": {"type": "integer", "minimum": 1}
+      }
+    },
+    "dataset_index_sha256": {"$ref": "#/$defs/digest"},
+    "release_manifest_sha256": {"$ref": "#/$defs/digest"},
+    "metrics_sha256": {"$ref": "#/$defs/digest"},
+    "model_sha256": {"$ref": "#/$defs/digest"},
+    "config_sha256": {"$ref": "#/$defs/digest"},
+    "test_metrics": {"type": "object", "minProperties": 1}
+  },
+  "$defs": {"digest": {"type": "string", "pattern": "^[a-f0-9]{64}$"}}
+}

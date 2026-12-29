@@ -1,0 +1,29 @@
+{
+  "count": 540,
+  "located": 540,
+  "exact": 540,
+  "controls": 108,
+  "false_positives": [],
+  "layouts": {
+    "simulation": 360,
+    "public_with_simulated_appendix": 180
+  },
+  "per_source": {
+    "flat": {
+      "total": 120,
+      "exact": 120
+    },
+    "power": {
+      "total": 180,
+      "exact": 180
+    },
+    "rent": {
+      "total": 120,
+      "exact": 120
+    },
+    "sale": {
+      "total": 120,
+      "exact": 120
+    }
+  }
+}

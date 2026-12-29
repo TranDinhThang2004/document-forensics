@@ -1,0 +1,60 @@
+{
+  "schema_version": "0.1.0",
+  "source": "fixture",
+  "analysis_id": "bold-status",
+  "documents": {
+    "original": {
+      "name": "original.docx",
+      "sha256": "8242bacaf4a233ba91b5ac350c26e6027f86ec1e20bfe44e8d2e63322bee5d77"
+    },
+    "modified": {
+      "name": "style.docx",
+      "sha256": "b4324c015e564de9df235078978ad764bddba50f57dc141751683af3b3db623a"
+    }
+  },
+  "pages": [
+    {
+      "id": "page-001",
+      "original": {
+        "url": "./original-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "901a4c1274680fa898e6b4bf1d5d084de3a38b4bb965e543bd1a6399013e9a44"
+      },
+      "modified": {
+        "url": "./modified-001.png",
+        "width": 816,
+        "height": 1056,
+        "sha256": "af03148e1fccd606431b618661bf7bba039bf177babf471de13ebb024730f775"
+      },
+      "difference": null
+    }
+  ],
+  "changes": [
+    {
+      "id": "bold-status-001",
+      "type": "run_formatting",
+      "title": "In đậm trạng thái nghiệm thu",
+      "before": "Theo định dạng mặc định",
+      "after": "In đậm trực tiếp",
+      "regions": [
+        {
+          "side": "original",
+          "page_id": "page-001",
+          "x": 0.14215686274509803,
+          "y": 0.45630622632575757,
+          "width": 0.3998544730392157,
+          "height": 0.02367424242424243
+        },
+        {
+          "side": "modified",
+          "page_id": "page-001",
+          "x": 0.14215686274509803,
+          "y": 0.45630622632575757,
+          "width": 0.4305874693627451,
+          "height": 0.02367424242424243
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "scope": "held_out_synthetic_authorization_workflows",
+  "label_order": [
+    "normal",
+    "tampered"
+  ],
+  "counts_by_split": {
+    "train": 144,
+    "validation": 48,
+    "test": 48
+  },
+  "normal_train_count": 72,
+  "normal_validation_count": 24,
+  "validation_normal_flag_rate": 0.08333333333333333,
+  "test_support": {
+    "normal": 24,
+    "tampered": 24
+  },
+  "test_templates": [
+    "en-course-record",
+    "en-freight-invoice",
+    "vi-stock-report",
+    "vi-water-report"
+  ],
+  "rule_review_threshold": 25,
+  "anomaly_threshold": 0.681205169969744,
+  "rule_policy_sha256": "7be2c807de654e65efbbbf67e919f6ecd7a3cf08e75417d7f20e97ec1e5941ea",
+  "dataset_sha256": "847e5014c4096c9fcf1bce56e7900922e79e977245e56194ceb175b1e2e79978",
+  "test_metrics": {
+    "rule": {
+      "balanced_accuracy": 0.5833333333333333,
+      "precision": 0.6,
+      "recall": 0.5,
+      "f1": 0.5454545454545454,
+      "roc_auc": 0.7170138888888888,
+      "average_precision": 0.7842574092574093,
+      "confusion_matrix": [
+        [
+          16,
+          8
+        ],
+        [
+          12,
+          12
+        ]
+      ]
+    },
+    "anomaly": {
+      "balanced_accuracy": 0.4166666666666667,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5034722222222222,
+      "average_precision": 0.4883396202671648,
+      "confusion_matrix": [
+        [
+          20,
+          4
+        ],
+        [
+          24,
+          0
+        ]
+      ]
+    }
+  },
+  "elapsed_seconds": 0.41924580000022615,
+  "process_rss_bytes": 179892224,
+  "peak_working_set_bytes": 613134336,
+  "environment": {
+    "python": "3.13.11",
+    "scikit_learn": "1.8.0"
+  }
+}

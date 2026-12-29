@@ -1,0 +1,5 @@
+scope,task,method,support,macro_precision,macro_recall,macro_f1,precision,recall,f1,balanced_accuracy,roc_auc,average_precision
+held_out_synthetic_templates,semantic,cosine_threshold,120,0.5227743271221532,0.4833333333333334,0.4947560419516644,,,,,,
+held_out_synthetic_templates,semantic,context_logistic,120,0.6704545454545454,0.6749999999999999,0.6693121693121693,,,,,,
+held_out_synthetic_authorization_workflows,anomaly,rule,48,,,,0.6,0.5,0.5454545454545454,0.5833333333333333,0.7170138888888888,0.7842574092574093
+held_out_synthetic_authorization_workflows,anomaly,anomaly,48,,,,0.0,0.0,0.0,0.4166666666666667,0.5034722222222222,0.4883396202671648

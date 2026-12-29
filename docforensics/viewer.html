@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>So sánh trang tài liệu</title>
+  <style>
+    :root { color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #192633; background: #eef1f4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { max-width: 1680px; margin: auto; padding: clamp(1rem, 3vw, 2.5rem); }
+    header, nav { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1rem; }
+    header { justify-content: space-between; border-bottom: 1px solid #cfd7de; padding-bottom: 1rem; }
+    h1 { margin: 0; font-size: clamp(1.5rem, 3vw, 2.2rem); line-height: 1.15; }
+    a { color: #144a86; }
+    nav { margin: 1rem 0; }
+    button, select { font: inherit; background: white; color: inherit; border: 1px solid #9aa9b8; border-radius: .3rem; padding: .4rem .65rem; }
+    button:disabled { opacity: .45; }
+    :focus-visible { outline: 3px solid #1463ad; outline-offset: 2px; }
+    .compare { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .8rem; }
+    figure { margin: 0; min-width: 0; border: 1px solid #cfd7de; background: #fff; }
+    figcaption { padding: .75rem; border-bottom: 1px solid #cfd7de; font-weight: 650; overflow-wrap: anywhere; }
+    figure img { display: block; width: 100%; height: auto; }
+    figure p { padding: .75rem; }
+    [hidden] { display: none !important; }
+    article { background:white; border:1px solid #cedae0; border-radius:10px; padding:1rem; margin:1rem 0; overflow-wrap:anywhere }
+    h2 {font-size:1.15rem;margin:0 0 .6rem} summary,button {cursor:pointer}
+    details {border-top:1px solid #dae2e7;padding:.65rem 0}
+    pre {white-space:pre-wrap;overflow-wrap:anywhere;font-size:.85rem}
+    #printPages {display:none}
+    @media print {
+      nav,button,a,#comparison,#status {display:none!important}
+      #printPages {display:block}
+      #printPages section {break-before:page}
+      body {background:white;font-size:10pt}
+      main {padding:0} article {border:0;padding:0}
+      .compare {grid-template-columns:repeat(3,minmax(0,1fr))!important}
+    }
+    @media (max-width: 720px) { .compare { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>So sánh trang tài liệu</h1>
+      <a href="/">So sánh mới và lịch sử</a>
+      <a id="report" download="bao-cao.json" hidden>Tải JSON</a>
+      <button id="print" disabled>In / Lưu PDF</button>
+    </header>
+    <article id="overview"></article>
+    <p id="status" role="status" aria-live="polite">Đang tải kết quả…</p>
+    <nav id="navigation" aria-label="Chọn trang" hidden>
+      <button id="previous" type="button">Trang trước</button>
+      <label for="pages">Cặp trang</label>
+      <select id="pages"></select>
+      <button id="next" type="button">Trang sau</button>
+    </nav>
+    <section class="compare" id="comparison" aria-label="Bản gốc, bản sửa và ảnh khác biệt" hidden>
+      <figure id="original"><figcaption></figcaption><img alt="Ảnh trang bản gốc"><p hidden>Không có trang tương ứng.</p></figure>
+      <figure id="modified"><figcaption></figcaption><img alt="Ảnh trang bản sửa"><p hidden>Không có trang tương ứng.</p></figure>
+      <figure id="difference"><figcaption>Khác biệt được đánh dấu</figcaption><img alt="Ảnh đánh dấu vùng thay đổi"></figure>
+    </section>
+    <article><h2>Thay đổi và bằng chứng</h2><div id="events"></div></article>
+    <article id="versions" hidden><h2>Phiên bản và fingerprint</h2></article>
+    <div id="printPages"></div>
+  </main>
+  <script>
+    const byId = id => document.getElementById(id);
+    const statusLabels = { unchanged: "Giống nhau", modified: "Đã thay đổi", added: "Trang thêm", removed: "Trang đã xóa" };
+    const reportPath = location.pathname.replace(/\/view\/?$/, "");
+    const selector = byId("pages");
+
+    function showSide(id, asset, title) {
+      const figure = byId(id);
+      figure.querySelector("figcaption").textContent = asset ? `${title} · Trang ${asset.page_number}` : title;
+      const image = figure.querySelector("img");
+      image.hidden = !asset;
+      if (asset) image.src = asset.url;
+      else image.removeAttribute("src");
+      figure.querySelector("p").hidden = !!asset;
+    }
+
+    function line(parent, text, tag = "p") {
+      const node = document.createElement(tag);
+      node.textContent = text;
+      parent.append(node);
+      return node;
+    }
+    function describe(result) {
+      const exact = result.exact_diff;
+      const overview = byId("overview");
+      line(overview, exact.original.filename + " → " + exact.modified.filename, "h2");
+      line(overview, "Mã phân tích " + result.analysis_id);
+      line(overview, exact.summary.total + " sự kiện, gồm cả thay đổi cấu trúc. Một lần sửa có thể tạo nhiều sự kiện.");
+      if (result.risk) {
+        line(overview, "Ưu tiên kiểm tra " + result.risk.score.toFixed(1) + "/100 · " + result.risk.severity, "strong");
+        line(overview, "Điểm theo quy tắc, chưa hiệu chỉnh trên dữ liệu thực tế. Cần xem bằng chứng để đánh giá từng thay đổi.");
+        for (const item of result.risk.contributions) {
+          line(overview, item.feature + " +" + item.contribution.toFixed(2) + " điểm · " + item.change_ids.join(", "));
+        }
+      }
+      const scores = new Map();
+      for (const score of result.semantic || []) {
+        for (const id of score.change_ids) scores.set(id, score);
+      }
+      for (const event of exact.changes) {
+        const row = document.createElement("details");
+        const target = event.location.modified || event.location.original;
+        line(row, [event.id, event.type, target.id].join(" · "), "summary");
+        const score = scores.get(event.id);
+        if (score) {
+          line(row, "Tác động ước tính " + score.semantic_impact + " · Độ tương đồng đoạn/ô " +
+            (score.similarity == null ? "không áp dụng" : score.similarity.toFixed(3)) + " · " + score.backend +
+            (score.critical_tokens_changed ? " · Có thay đổi số hoặc từ khóa nghĩa vụ/phủ định" : ""));
+        }
+        for (const side of ["original","modified"]) {
+          line(row, side === "original" ? "Bản gốc" : "Bản sửa", "strong");
+          line(row, JSON.stringify(event.location[side]) + "\n" + JSON.stringify(event[side], null, 2), "pre");
+        }
+        line(row, JSON.stringify(event.evidence, null, 2), "pre");
+        byId("events").append(row);
+      }
+      if (!exact.changes.length) line(byId("events"), "Không phát hiện thay đổi trong phạm vi đối chiếu.");
+      for (const version of result.versions || []) {
+        byId("versions").hidden = false;
+        line(byId("versions"), version.filename + " · " + version.id, "strong");
+        line(byId("versions"), "SHA-256 " + version.sha256 + "\nFingerprint " + version.fingerprint, "pre");
+        line(byId("versions"), JSON.stringify(version.components,null,2),"pre");
+      }
+    }
+    async function initialize() {
+      const response = await fetch(reportPath);
+      if (!response.ok) throw new Error("Report unavailable");
+      const result = await response.json();
+      describe(result);
+      const pages = result.visual_diff.pages;
+      byId("report").href = result.report_url;
+      byId("report").hidden = false;
+      if (!pages.length) {
+        byId("status").textContent = "Báo cáo không có trang đã render.";
+        return;
+      }
+      for (const page of pages) {
+        selector.add(new Option(`${page.order} · ${statusLabels[page.status]}`, page.order));
+      }
+      function showPage() {
+        const page = pages[selector.selectedIndex];
+        showSide("original", page.original, result.exact_diff.original.filename);
+        showSide("modified", page.modified, result.exact_diff.modified.filename);
+        byId("difference").querySelector("img").src = page.difference_url;
+        byId("previous").disabled = selector.selectedIndex === 0;
+        byId("next").disabled = selector.selectedIndex === pages.length - 1;
+        byId("status").textContent = `Cặp ${page.order}/${pages.length} · ${statusLabels[page.status]} · ${page.regions.length} vùng đánh dấu`;
+      }
+      selector.addEventListener("change", showPage);
+      byId("previous").addEventListener("click", () => { selector.selectedIndex--; showPage(); });
+      byId("next").addEventListener("click", () => { selector.selectedIndex++; showPage(); });
+      byId("navigation").hidden = false;
+      byId("comparison").hidden = false;
+      showPage();
+      byId("print").disabled = false;
+      byId("print").onclick = async () => {
+        const printPages = byId("printPages");
+        printPages.replaceChildren();
+        for (const page of pages) {
+          const group = document.createElement("section");
+          group.className = "compare";
+          for (const [title,url] of [["Gốc",page.original?.url],["Sửa",page.modified?.url],["Khác biệt",page.difference_url]]) {
+            const figure = document.createElement("figure");
+            line(figure, title + " · Cặp " + page.order + " · " + statusLabels[page.status], "figcaption");
+            if (url) {
+              const image = new Image();
+              image.src = url;
+              figure.append(image);
+            }
+            group.append(figure);
+          }
+          printPages.append(group);
+        }
+        const closed = [...document.querySelectorAll("details:not([open])")];
+        try {
+          await Promise.all([...printPages.querySelectorAll("img")].map(image => image.decode()));
+          closed.forEach(item => item.open = true);
+          window.print();
+        } catch {
+          byId("status").textContent = "Thiếu ảnh trang. Kiểm tra lại thư mục kết quả trước khi in.";
+        } finally {
+          closed.forEach(item => item.open = false);
+          printPages.replaceChildren();
+        }
+      };
+    }
+    initialize().catch(() => { byId("status").textContent = "Không tải được kết quả phân tích."; });
+  </script>
+</body>
+</html>

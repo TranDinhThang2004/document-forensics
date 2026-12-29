@@ -1,0 +1,34 @@
+{
+  "fixtures": [
+    {
+      "id": "deadline",
+      "name": "Thay thời hạn hiệu chuẩn",
+      "url": "./deadline/result.json"
+    },
+    {
+      "id": "inventory",
+      "name": "Sửa số lượng trong bảng",
+      "url": "./inventory/result.json"
+    },
+    {
+      "id": "progress-image",
+      "name": "Thay ảnh tiến độ",
+      "url": "./progress-image/result.json"
+    },
+    {
+      "id": "bold-status",
+      "name": "Đổi định dạng trạng thái",
+      "url": "./bold-status/result.json"
+    },
+    {
+      "id": "unchanged",
+      "name": "Đối chứng không thay đổi",
+      "url": "./unchanged/result.json"
+    },
+    {
+      "id": "appendix-page",
+      "name": "Sửa mã ở trang phụ lục",
+      "url": "./appendix-page/result.json"
+    }
+  ]
+}

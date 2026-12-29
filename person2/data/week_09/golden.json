@@ -1,0 +1,164 @@
+{
+  "scope": "authored_synthetic_regression",
+  "cases": [
+    {
+      "id": "identical-copy",
+      "corpus": "week03",
+      "pair_id": "week03/unchanged/consent-identical",
+      "types": {},
+      "note": "byte_identical_control",
+      "template_id": "en-consent-form",
+      "original": "week03/unchanged/consent-identical/original.docx",
+      "modified": "week03/unchanged/consent-identical/modified.docx",
+      "ground_truth": "week03/unchanged/consent-identical/ground_truth.json",
+      "ground_truth_sha256": "ce263da161e50ef2634673428d8b914ea72ce57ce19bee3d9848e095cb35eb47",
+      "original_sha256": "f7082984bbd14dca666d867beb58ed7459f76ad145e5373af28b4eda0fce03bf",
+      "modified_sha256": "f7082984bbd14dca666d867beb58ed7459f76ad145e5373af28b4eda0fce03bf"
+    },
+    {
+      "id": "payment-deadline",
+      "corpus": "week03",
+      "pair_id": "week02/text/vi-service-contract",
+      "types": {
+        "text_replacement": 1
+      },
+      "note": "week02_synthetic_fixture",
+      "template_id": "vi-service-contract",
+      "original": "week02/text/vi-service-contract/original.docx",
+      "modified": "week02/text/vi-service-contract/modified.docx",
+      "ground_truth": "week02/text/vi-service-contract/ground_truth.json",
+      "ground_truth_sha256": "64d03959ad6dfbeea30efd1bad76a0104cb80f029880c6f572b4e9390c61011f",
+      "original_sha256": "53fa3f9de53c961e7ff0a4dd8305a308731718f95731d23fe63bcf19dc329600",
+      "modified_sha256": "a854a68508809cbee87584355fa11c9c4a69dcd07d631fb59fe4189686e40331"
+    },
+    {
+      "id": "combined-text",
+      "corpus": "week03",
+      "pair_id": "week03/multi-text/service-window",
+      "types": {
+        "text_replacement": 1,
+        "text_insertion": 1
+      },
+      "note": "week03_synthetic_fixture",
+      "template_id": "vi-service-contract",
+      "original": "week03/multi-text/service-window/original.docx",
+      "modified": "week03/multi-text/service-window/modified.docx",
+      "ground_truth": "week03/multi-text/service-window/ground_truth.json",
+      "ground_truth_sha256": "9f507ff3d51b861fd037cece2747340c295672bc60a8f2665375ed189794d32c",
+      "original_sha256": "53fa3f9de53c961e7ff0a4dd8305a308731718f95731d23fe63bcf19dc329600",
+      "modified_sha256": "2a4fdbd0a6646f2e454ae65d4f8150037734ded3c4bc7b6a9cc9ca5646ec09d8"
+    },
+    {
+      "id": "added-table-row",
+      "corpus": "week03",
+      "pair_id": "week03/table/invoice-add-line",
+      "types": {
+        "table_cell_added": 4
+      },
+      "note": "week03_synthetic_fixture",
+      "template_id": "vi-invoice",
+      "original": "week03/table/invoice-add-line/original.docx",
+      "modified": "week03/table/invoice-add-line/modified.docx",
+      "ground_truth": "week03/table/invoice-add-line/ground_truth.json",
+      "ground_truth_sha256": "17e476a2c97078ef115bfe7962178c59aa0dd87a9b2b5e7a85a13ae37318b2ed",
+      "original_sha256": "50027c0f1419d2f328daecf6c70d6580534d03d416bab56b42549faaa6305c4a",
+      "modified_sha256": "7297478b285af3ab43defeb3e0fec32599fc19eb13284ef0d55c7e0bd87d1cd9"
+    },
+    {
+      "id": "visual-format",
+      "corpus": "week03",
+      "pair_id": "week02/format/vi-equipment-form",
+      "types": {
+        "run_formatting": 1
+      },
+      "note": "week02_synthetic_fixture",
+      "template_id": "vi-equipment-form",
+      "original": "week02/format/vi-equipment-form/original.docx",
+      "modified": "week02/format/vi-equipment-form/modified.docx",
+      "ground_truth": "week02/format/vi-equipment-form/ground_truth.json",
+      "ground_truth_sha256": "fa817c2539a4e518d80ba3e1175d1d5ea642c9dc82e83c5166f0255138d3b9dc",
+      "original_sha256": "b77b82b0307b77d83b84d7f42df19312e9f6563f201b7bd3975c45884e23731e",
+      "modified_sha256": "20d37d72629c2d80820fc3be9ec843233b3d60b7e7cab2dbe7077e80f09bc13d"
+    },
+    {
+      "id": "media-replacement",
+      "corpus": "week03",
+      "pair_id": "week02/image/vi-water-report",
+      "types": {
+        "image_replacement": 1
+      },
+      "note": "week02_synthetic_fixture",
+      "template_id": "vi-water-report",
+      "original": "week02/image/vi-water-report/original.docx",
+      "modified": "week02/image/vi-water-report/modified.docx",
+      "ground_truth": "week02/image/vi-water-report/ground_truth.json",
+      "ground_truth_sha256": "472527440783a2068b6dbafc96d11660c775971e437a2c99ec360ea52e054fc5",
+      "original_sha256": "0e6736e5582a4a2ecb83e55fa34ed94ad5285d2915e6cfae0957cbf6e2f855ef",
+      "modified_sha256": "a6a2979a613dbb032098df2c04d280b4f48ec65e237f4a9a263174c5a6d4ccd8"
+    },
+    {
+      "id": "image-dimensions",
+      "corpus": "week03",
+      "pair_id": "week03/image/water-image-geometry",
+      "types": {
+        "image_geometry_change": 1
+      },
+      "note": "week03_synthetic_fixture",
+      "template_id": "vi-water-report",
+      "original": "week03/image/water-image-geometry/original.docx",
+      "modified": "week03/image/water-image-geometry/modified.docx",
+      "ground_truth": "week03/image/water-image-geometry/ground_truth.json",
+      "ground_truth_sha256": "4729d7078873551d1bea24a2af29323f78df10972af508861249c3f6206637c6",
+      "original_sha256": "0e6736e5582a4a2ecb83e55fa34ed94ad5285d2915e6cfae0957cbf6e2f855ef",
+      "modified_sha256": "74e0dbd13f63c893145d8d39934d8a79b3fc72ec07a1ab3aff29db13b0b9fcd0"
+    },
+    {
+      "id": "header-edit",
+      "corpus": "week04",
+      "pair_id": "contract-header-reference",
+      "types": {
+        "header_edit": 1
+      },
+      "note": "authored_structural_fixture",
+      "template_id": "vi-service-contract",
+      "original": "pairs/contract-header-reference/original.docx",
+      "modified": "pairs/contract-header-reference/modified.docx",
+      "ground_truth": "pairs/contract-header-reference/ground_truth.json",
+      "ground_truth_sha256": "e9c737be39bdd3d3ba918e240878f8b0201b992f3d3b399335b1cffb31be5821",
+      "original_sha256": "53fa3f9de53c961e7ff0a4dd8305a308731718f95731d23fe63bcf19dc329600",
+      "modified_sha256": "b3d557687c4c955d7a33ded213c4cfd78a742aada5890a24a99924a164aec2db"
+    },
+    {
+      "id": "page-margin",
+      "corpus": "week04",
+      "pair_id": "equipment-top-margin",
+      "types": {
+        "section_margin_edit": 1
+      },
+      "note": "authored_structural_fixture",
+      "template_id": "vi-equipment-form",
+      "original": "pairs/equipment-top-margin/original.docx",
+      "modified": "pairs/equipment-top-margin/modified.docx",
+      "ground_truth": "pairs/equipment-top-margin/ground_truth.json",
+      "ground_truth_sha256": "1810787c442200f1bc5632727d7a866aff1626e344983d7fb892155144aa9967",
+      "original_sha256": "b77b82b0307b77d83b84d7f42df19312e9f6563f201b7bd3975c45884e23731e",
+      "modified_sha256": "9ea163f2b8da0608d106c41798dd5cc1ea6d4870cdf1b40b1ee0cb1f02bab36f"
+    },
+    {
+      "id": "relationship-alias",
+      "corpus": "week04",
+      "pair_id": "grant-renumber-relationship",
+      "types": {
+        "package_relationship_id_changed": 1
+      },
+      "note": "authored_structural_fixture",
+      "template_id": "en-grant-report",
+      "original": "pairs/grant-renumber-relationship/original.docx",
+      "modified": "pairs/grant-renumber-relationship/modified.docx",
+      "ground_truth": "pairs/grant-renumber-relationship/ground_truth.json",
+      "ground_truth_sha256": "cea93985b422af9ba79681fc64e3b278f8b55c7f9d25f6c81ec25363473f9389",
+      "original_sha256": "a0e20622434b8673373c5739489c1653c3fad74417cdf3cbddf6c1a40c497a8d",
+      "modified_sha256": "77a60404c316b955525c85c605ab9ccf2e8f882f5487245340436844c1fd1c92"
+    }
+  ]
+}

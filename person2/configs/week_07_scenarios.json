@@ -1,0 +1,17 @@
+{
+  "seed": 71,
+  "profiles": [
+    {"id":"byte-identical","label":"normal","selection":["LOW",1,"standalone"],"use_modified":false,"extras":[],"provenance":"Bản được duyệt được chuyển lại nguyên byte."},
+    {"id":"approved-copyedit","label":"normal","selection":["LOW",1,"standalone"],"use_modified":true,"extras":[],"provenance":"Biên tập viên được giao chỉnh từ ngữ của bản nháp."},
+    {"id":"approved-term","label":"normal","selection":["HIGH",1,"standalone"],"use_modified":true,"extras":[],"provenance":"Người có quyền phê duyệt đổi điều khoản chính và phát hành bản mới."},
+    {"id":"approved-workflow","label":"normal","selection":["MEDIUM",1,"standalone"],"use_modified":true,"extras":["header"],"provenance":"Tổ nghiệp vụ duyệt thay quy trình phụ và cập nhật đầu trang."},
+    {"id":"approved-layout","label":"normal","selection":["LOW",2,"embedded"],"use_modified":true,"extras":["format","table"],"provenance":"Chủ tài liệu duyệt định dạng tiêu đề và hiệu chỉnh một ô đối chiếu."},
+    {"id":"approved-asset","label":"normal","selection":["MEDIUM",2,"embedded"],"use_modified":true,"extras":["image"],"provenance":"Chủ tài liệu duyệt cập nhật biểu đồ kiểm tra và quy trình phụ."},
+    {"id":"unapproved-wording","label":"tampered","selection":["LOW",3,"standalone"],"use_modified":true,"extras":[],"provenance":"Kịch bản sửa câu ngoài lượt biên tập được phép, ý chính giữ nguyên."},
+    {"id":"unapproved-term","label":"tampered","selection":["HIGH",2,"standalone"],"use_modified":true,"extras":[],"provenance":"Kịch bản đổi điều khoản chính ngoài luồng phê duyệt."},
+    {"id":"unapproved-header","label":"tampered","selection":["MEDIUM",3,"standalone"],"use_modified":true,"extras":["header"],"provenance":"Kịch bản thay đầu trang và quy trình phụ sau khi bản được khóa."},
+    {"id":"unapproved-layout","label":"tampered","selection":["MEDIUM",4,"embedded"],"use_modified":true,"extras":["section","format","table"],"provenance":"Kịch bản sửa lề, tiêu đề và số liệu đối chiếu trên bản đã phát hành."},
+    {"id":"unapproved-asset","label":"tampered","selection":["HIGH",3,"embedded"],"use_modified":true,"extras":["image","format"],"provenance":"Kịch bản thay biểu đồ cùng với sửa điều khoản sau khi bản được phê duyệt."},
+    {"id":"unapproved-compound","label":"tampered","selection":["HIGH",4,"standalone"],"use_modified":true,"extras":["image","header","section","table"],"provenance":"Kịch bản sửa đồng thời nội dung, thông tin đầu trang, số liệu bảng, lề và biểu đồ ngoài luồng phê duyệt."}
+  ]
+}

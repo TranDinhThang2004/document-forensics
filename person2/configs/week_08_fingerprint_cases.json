@@ -1,0 +1,18 @@
+[
+  {"id":"same-file","operation":"copy","relation":"equal","same":["content","structure","style","media"],"changed":[]},
+  {"id":"file-renamed","operation":"rename","relation":"equal","same":["content","structure","style","media"],"changed":[]},
+  {"id":"zip-repacked","operation":"repack","relation":"different","same":["content","structure","style","media"],"changed":[]},
+  {"id":"volatile-author","operation":"metadata","field":"last_modified_by","relation":"different","same":["content","structure","style","media"],"changed":[]},
+  {"id":"volatile-timestamp","operation":"metadata","field":"modified","relation":"different","same":["content","structure","style","media"],"changed":[]},
+  {"id":"volatile-revision","operation":"metadata","field":"revision","relation":"different","same":["content","structure","style","media"],"changed":[]},
+  {"id":"text-content","operation":"week03","pair_id":"week02/text/vi-service-contract","relation":"different","same":["structure","style","media"],"changed":["content"]},
+  {"id":"table-content","operation":"week03","pair_id":"week02/table/vi-invoice","relation":"different","same":["structure","style","media"],"changed":["content"]},
+  {"id":"direct-format","operation":"week03","pair_id":"week02/format/vi-academic-record","relation":"different","same":["content","media"],"changed":["style"]},
+  {"id":"media-replaced","operation":"week03","pair_id":"week02/image/vi-water-report","relation":"different","same":["content","structure","style"],"changed":["media"]},
+  {"id":"geometry-only","operation":"week03","pair_id":"week03/image/water-image-geometry","relation":"different","same":["content","media"],"changed":[],"any_changed":["style","structure"]},
+  {"id":"relationship-renamed","operation":"week03","pair_id":"week03/image/grant-image-relationship","relation":"different","same":["content","style","media"],"changed":[]},
+  {"id":"package-added","operation":"week04","pair_id":"exam-add-context-note","relation":"different","same":["content","style","media"],"changed":["structure"]},
+  {"id":"section-margin","operation":"week04","pair_id":"equipment-top-margin","relation":"different","same":["content","media"],"changed":[],"any_changed":["structure","style"]},
+  {"id":"numbering-edited","operation":"week04","pair_id":"utility-number-start","relation":"different","same":["content","media"],"changed":[],"any_changed":["structure","style"]},
+  {"id":"header-text","operation":"week04","pair_id":"contract-header-reference","relation":"different","same":["style","media"],"changed":["content"]}
+]

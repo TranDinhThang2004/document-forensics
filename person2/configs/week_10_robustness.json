@@ -1,0 +1,8 @@
+[
+  {"id": "control-office-resave", "source": "original.docx", "noise": "resave", "content_change": "none"},
+  {"id": "control-minor-format", "source": "original.docx", "noise": "format", "content_change": "none"},
+  {"id": "deadline-with-metadata", "source": "text.docx", "noise": "metadata", "content_change": "text_replacement"},
+  {"id": "deadline-with-format", "source": "text.docx", "noise": "format", "content_change": "text_replacement"},
+  {"id": "deadline-after-resave", "source": "text.docx", "noise": "resave", "content_change": "text_replacement"},
+  {"id": "table-after-resave", "source": "table.docx", "noise": "resave", "content_change": "table_cell_edit"}
+]

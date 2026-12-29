@@ -1,0 +1,135 @@
+{
+  "python": "3.13.11",
+  "system": "Windows",
+  "machine": "AMD64",
+  "python_docx": "1.2.0",
+  "repeat": 10,
+  "initial_seed": 17,
+  "timed_samples": 30,
+  "min_ms": 95.6410000071628,
+  "median_ms": 110.07684999640333,
+  "max_ms": 176.563899993198,
+  "total_ms": 3462.917200042284,
+  "samples": [
+    {
+      "pair_id": "pair-0001",
+      "elapsed_ms": 117.33830001321621
+    },
+    {
+      "pair_id": "pair-0002",
+      "elapsed_ms": 107.04149999946821
+    },
+    {
+      "pair_id": "pair-0003",
+      "elapsed_ms": 111.93549999734387
+    },
+    {
+      "pair_id": "pair-0004",
+      "elapsed_ms": 107.56250000849832
+    },
+    {
+      "pair_id": "pair-0005",
+      "elapsed_ms": 149.23100000305567
+    },
+    {
+      "pair_id": "pair-0006",
+      "elapsed_ms": 101.8947999982629
+    },
+    {
+      "pair_id": "pair-0007",
+      "elapsed_ms": 97.93020000506658
+    },
+    {
+      "pair_id": "pair-0008",
+      "elapsed_ms": 96.49170000921004
+    },
+    {
+      "pair_id": "pair-0009",
+      "elapsed_ms": 109.41720000118949
+    },
+    {
+      "pair_id": "pair-0010",
+      "elapsed_ms": 101.62650000711437
+    },
+    {
+      "pair_id": "pair-0011",
+      "elapsed_ms": 95.6410000071628
+    },
+    {
+      "pair_id": "pair-0012",
+      "elapsed_ms": 97.01850000419654
+    },
+    {
+      "pair_id": "pair-0013",
+      "elapsed_ms": 172.76810000475962
+    },
+    {
+      "pair_id": "pair-0014",
+      "elapsed_ms": 114.98800000117626
+    },
+    {
+      "pair_id": "pair-0015",
+      "elapsed_ms": 109.00690000562463
+    },
+    {
+      "pair_id": "pair-0016",
+      "elapsed_ms": 110.73649999161717
+    },
+    {
+      "pair_id": "pair-0017",
+      "elapsed_ms": 111.95259999658447
+    },
+    {
+      "pair_id": "pair-0018",
+      "elapsed_ms": 112.58400000224356
+    },
+    {
+      "pair_id": "pair-0019",
+      "elapsed_ms": 109.00009999750182
+    },
+    {
+      "pair_id": "pair-0020",
+      "elapsed_ms": 100.26809999544639
+    },
+    {
+      "pair_id": "pair-0021",
+      "elapsed_ms": 154.5724000025075
+    },
+    {
+      "pair_id": "pair-0022",
+      "elapsed_ms": 103.32169999310281
+    },
+    {
+      "pair_id": "pair-0023",
+      "elapsed_ms": 114.68140000943094
+    },
+    {
+      "pair_id": "pair-0024",
+      "elapsed_ms": 102.58459999749903
+    },
+    {
+      "pair_id": "pair-0025",
+      "elapsed_ms": 115.56009999185335
+    },
+    {
+      "pair_id": "pair-0026",
+      "elapsed_ms": 106.63570000906475
+    },
+    {
+      "pair_id": "pair-0027",
+      "elapsed_ms": 125.34130000858568
+    },
+    {
+      "pair_id": "pair-0028",
+      "elapsed_ms": 116.82129999098834
+    },
+    {
+      "pair_id": "pair-0029",
+      "elapsed_ms": 112.40179999731481
+    },
+    {
+      "pair_id": "pair-0030",
+      "elapsed_ms": 176.563899993198
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": "0.1.0",
+  "document_id": "original",
+  "blocks": [
+    {
+      "kind": "paragraph",
+      "block_id": "paragraph-0",
+      "runs": [{"run_id": "run-0", "text": "Thời hạn 15 ngày."}]
+    }
+  ]
+}

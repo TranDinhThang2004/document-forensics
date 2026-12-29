@@ -1,0 +1,11 @@
+person2/data/week_07/features.jsonl -text
+person2/data/contracts/classifier.json -text
+person2/data/week_06/classifier.json -text
+person2/configs/week_02_templates.json -text
+person2/configs/week_06_impact_cards.json -text
+*.zip binary
+*.docx binary
+*.pptx binary
+*.xlsx binary
+*.pdf binary
+*.cmd text eol=crlf

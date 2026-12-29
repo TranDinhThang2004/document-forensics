@@ -1,0 +1,125 @@
+{
+  "scope": "local_frozen_synthetic_inference",
+  "release_manifest_sha256": "c8f514f3c45810bc98d5f87cdad99d99016dfe235d6b42794a0d640777451699",
+  "median_repeats": 3,
+  "semantic_config_sha256": "ad220123d7b00a8ec8fa9ac7039e0dc361f8a2791998445270b0c76e648b4450",
+  "classifier_sha256": "abfa6c626797e224cbfd8694b479f67aa507e54f6e5afd212cd1ef6b89d499d8",
+  "risk_policy_sha256": "7be2c807de654e65efbbbf67e919f6ecd7a3cf08e75417d7f20e97ec1e5941ea",
+  "isolation_forest_sha256": "b94e964c45135f95239a105c65b0263bfde7dda59c4d8f8d61af51605822e004",
+  "environment": {
+    "system": "Windows",
+    "machine": "AMD64",
+    "python": "3.13.11",
+    "onnxruntime": "1.23.2",
+    "scikit-learn": "1.8.0",
+    "psutil": "7.2.1"
+  },
+  "semantic": [
+    {
+      "cases": 120,
+      "encoder_batch_size": 1,
+      "initialization_seconds": 1.4815012999997634,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "seconds": [
+        1.2988892999997006,
+        1.3032447999999022,
+        1.2961241999996673
+      ],
+      "median_seconds": 1.2988892999997006,
+      "rss_bytes": 472887296,
+      "peak_working_set_bytes": 555008000,
+      "label_changes_vs_default": 2,
+      "max_cosine_delta_vs_default": 0.053815603256225586
+    },
+    {
+      "cases": 120,
+      "encoder_batch_size": 8,
+      "initialization_seconds": 1.2980227999996714,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "seconds": [
+        1.128607699999975,
+        1.1210044000004018,
+        1.1161998999996285
+      ],
+      "median_seconds": 1.1210044000004018,
+      "rss_bytes": 500899840,
+      "peak_working_set_bytes": 555024384,
+      "label_changes_vs_default": 0,
+      "max_cosine_delta_vs_default": 0.0333823561668396
+    },
+    {
+      "cases": 120,
+      "encoder_batch_size": 24,
+      "initialization_seconds": 1.3380423000003248,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "seconds": [
+        1.1192492999998649,
+        1.1163449999999102,
+        1.12941869999986
+      ],
+      "median_seconds": 1.1192492999998649,
+      "rss_bytes": 541888512,
+      "peak_working_set_bytes": 555286528,
+      "label_changes_vs_default": 0,
+      "max_cosine_delta_vs_default": 0.0
+    },
+    {
+      "cases": 120,
+      "encoder_batch_size": 48,
+      "initialization_seconds": 1.3219218999997793,
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "seconds": [
+        1.1803967999999259,
+        1.2042603999998391,
+        1.2179860999999619
+      ],
+      "median_seconds": 1.2042603999998391,
+      "rss_bytes": 607260672,
+      "peak_working_set_bytes": 617463808,
+      "label_changes_vs_default": 1,
+      "max_cosine_delta_vs_default": 0.042145609855651855
+    }
+  ],
+  "risk": {
+    "cases": 48,
+    "rules": {
+      "seconds": [
+        0.0015081000001373468,
+        0.0013158000001567416,
+        0.0011918999998670188
+      ],
+      "median_seconds": 0.0013158000001567416,
+      "rss_bytes": 126423040,
+      "peak_working_set_bytes": 126857216
+    },
+    "rules_with_isolation_forest": {
+      "seconds": [
+        0.522782499999721,
+        0.5927959999999075,
+        0.5742167999997037
+      ],
+      "median_seconds": 0.5742167999997037,
+      "rss_bytes": 126525440,
+      "peak_working_set_bytes": 126857216
+    },
+    "isolation_forest_batch_only": {
+      "seconds": [
+        0.01556140000002415,
+        0.013675200000307086,
+        0.0085439999998016
+      ],
+      "median_seconds": 0.013675200000307086,
+      "rss_bytes": 126529536,
+      "peak_working_set_bytes": 126857216,
+      "max_absolute_delta_vs_service": 0.0
+    }
+  }
+}

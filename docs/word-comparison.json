@@ -1,0 +1,32 @@
+﻿[
+    {
+        "case":  "deadline",
+        "version":  "16.0",
+        "revisions":  2
+    },
+    {
+        "case":  "inventory",
+        "version":  "16.0",
+        "revisions":  2
+    },
+    {
+        "case":  "progress-image",
+        "version":  "16.0",
+        "revisions":  2
+    },
+    {
+        "case":  "bold-status",
+        "version":  "16.0",
+        "revisions":  1
+    },
+    {
+        "case":  "unchanged",
+        "version":  "16.0",
+        "revisions":  0
+    },
+    {
+        "case":  "appendix-page",
+        "version":  "16.0",
+        "revisions":  2
+    }
+]

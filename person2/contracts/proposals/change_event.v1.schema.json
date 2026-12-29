@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ChangeEvent 1.0.0 proposal for group review",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "event_id", "source", "confidence_source", "change_type", "original", "modified"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "event_id": {"$ref": "#/$defs/id"},
+    "source": {"enum": ["exact_diff", "string_baseline"]},
+    "confidence_source": {"enum": ["string_alignment", "table_alignment", "media_comparison"]},
+    "change_type": {"enum": ["text_insertion", "text_deletion", "text_replacement", "table_cell_edit", "table_cell_added", "table_cell_removed", "image_replacement", "image_geometry_change", "image_relationship_change"]},
+    "original": {"type": ["object", "null"]},
+    "modified": {"type": ["object", "null"]}
+  },
+  "allOf": [
+    {"if": {"properties": {"source": {"const": "string_baseline"}}}, "then": {"properties": {"confidence_source": {"const": "string_alignment"}}}},
+    {"if": {"properties": {"change_type": {"enum": ["text_insertion", "text_deletion", "text_replacement"]}}},
+      "then": {"properties": {"original": {"$ref": "#/$defs/text_side"}, "modified": {"$ref": "#/$defs/text_side"}, "confidence_source": {"const": "string_alignment"}}}},
+    {"if": {"properties": {"change_type": {"const": "text_insertion"}}}, "then": {"properties": {"original": {"properties": {"text": {"const": ""}}}, "modified": {"properties": {"text": {"minLength": 1}}}}}},
+    {"if": {"properties": {"change_type": {"const": "text_deletion"}}}, "then": {"properties": {"original": {"properties": {"text": {"minLength": 1}}}, "modified": {"properties": {"text": {"const": ""}}}}}},
+    {"if": {"properties": {"change_type": {"const": "text_replacement"}}}, "then": {"properties": {"original": {"properties": {"text": {"minLength": 1}}}, "modified": {"properties": {"text": {"minLength": 1}}}}}},
+    {"if": {"properties": {"change_type": {"enum": ["table_cell_edit", "table_cell_added", "table_cell_removed"]}}},
+      "then": {"properties": {"confidence_source": {"const": "table_alignment"}, "source": {"const": "exact_diff"}}}},
+    {"if": {"properties": {"change_type": {"const": "table_cell_edit"}}}, "then": {"properties": {"original": {"$ref": "#/$defs/table_side"}, "modified": {"$ref": "#/$defs/table_side"}}}},
+    {"if": {"properties": {"change_type": {"const": "table_cell_added"}}}, "then": {"properties": {"original": {"type": "null"}, "modified": {"$ref": "#/$defs/table_side"}}}},
+    {"if": {"properties": {"change_type": {"const": "table_cell_removed"}}}, "then": {"properties": {"original": {"$ref": "#/$defs/table_side"}, "modified": {"type": "null"}}}},
+    {"if": {"properties": {"change_type": {"enum": ["image_replacement", "image_geometry_change", "image_relationship_change"]}}},
+      "then": {"properties": {"original": {"$ref": "#/$defs/image_side"}, "modified": {"$ref": "#/$defs/image_side"}, "confidence_source": {"const": "media_comparison"}, "source": {"const": "exact_diff"}}}}
+  ],
+  "$defs": {
+    "id": {"type": "string", "minLength": 1},
+    "index": {"type": "integer", "minimum": 0},
+    "text_side": {
+      "type": "object", "additionalProperties": false,
+      "required": ["document_id", "paragraph_id", "start", "end", "text"],
+      "properties": {
+        "document_id": {"$ref": "#/$defs/id"}, "paragraph_id": {"$ref": "#/$defs/id"},
+        "run_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "start": {"$ref": "#/$defs/index"}, "end": {"$ref": "#/$defs/index"}, "text": {"type": "string"}
+      }
+    },
+    "table_side": {
+      "type": "object", "additionalProperties": false,
+      "required": ["document_id", "table_path", "text"],
+      "properties": {
+        "document_id": {"$ref": "#/$defs/id"}, "text": {"type": "string"},
+        "table_path": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/cell"}}
+      }
+    },
+    "cell": {
+      "type": "object", "additionalProperties": false, "required": ["table", "row", "column"],
+      "properties": {"table": {"$ref": "#/$defs/index"}, "row": {"$ref": "#/$defs/index"}, "column": {"$ref": "#/$defs/index"}}
+    },
+    "image_side": {
+      "type": "object", "additionalProperties": false,
+      "required": ["document_id", "image_id", "part", "sha256", "width_emu", "height_emu"],
+      "properties": {
+        "document_id": {"$ref": "#/$defs/id"}, "image_id": {"$ref": "#/$defs/id"},
+        "part": {"$ref": "#/$defs/id"}, "relationship_id": {"$ref": "#/$defs/id"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "width_emu": {"type": "integer", "minimum": 1}, "height_emu": {"type": "integer", "minimum": 1}
+      }
+    }
+  }
+}

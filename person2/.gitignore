@@ -1,0 +1,11 @@
+.venv/
+.tooling/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+artifacts/
+frontend/node_modules/
+# Ship the built UI so first-time users can launch without Node.js.
+frontend/.env.local

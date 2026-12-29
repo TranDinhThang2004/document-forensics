@@ -1,0 +1,489 @@
+{
+  "renderer": "docx-preview 0.3.7",
+  "browser": "159.0.4402.55",
+  "phase": "browser_renderer_qa",
+  "total_pairs": 20,
+  "passed_pairs": 20,
+  "pairs": [
+    {
+      "pair_id": "week02/text/vi-service-contract",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "b5f96a35be780c8e459b1332ac00d61a7b4d58a9a6a51df6f01dfb36e86744c7"
+          }
+        ],
+        "elapsed_ms": 415
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "799a194a1dfc7c2c77e3b4ba0033ab4e5626101854a4156f9a8a2a3912938830"
+          }
+        ],
+        "elapsed_ms": 184
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-invoice",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "e6b8dfc2e2ec955698205dbba5f068db67a43c212802cb7ea71a07f30b279609"
+          }
+        ],
+        "elapsed_ms": 179
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "34903f3e78090888cddeffd39df8c733400ef5ab94badfe1b1c847bc055d406a"
+          }
+        ],
+        "elapsed_ms": 183
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-water-report",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "c69186eb6ee485b9090536897568b59db6da2b996ef8e982c573a6ce0f794efc"
+          }
+        ],
+        "elapsed_ms": 239
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "2401aa049652ffe7e01f8dd94223e2d0f168a16f15515b73f19fbbb372d78022"
+          }
+        ],
+        "elapsed_ms": 199
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-access-notice",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "cab5a03af187ae6db0502eb59e2128c4d012cd83f34da539fef22fcc7be31a94"
+          }
+        ],
+        "elapsed_ms": 208
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "4047bcb00698a7687159ef18f3539e44e10a959428d8f0d7cf44e8728fd266b8"
+          }
+        ],
+        "elapsed_ms": 199
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-academic-record",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "e50e88b2f6b6d25ad9db5ee4ce24128978530feea5cc02e7d04713a66fa293f4"
+          }
+        ],
+        "elapsed_ms": 217
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "47676181ecfe004ce67165816ec3ee8fc21c895bbe79c5f80880ded6c4ab9bce"
+          }
+        ],
+        "elapsed_ms": 213
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-equipment-form",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "344e8230144fd9db7c6366f0ef95f0673f8a1b848c9ad4b263546e265923e011"
+          }
+        ],
+        "elapsed_ms": 214
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "096231a88aa31ebe9a2fb97be5d5c20a2d4c9cefd05469d092e08d6405e2c928"
+          }
+        ],
+        "elapsed_ms": 227
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-procurement-contract",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "69debd7393320c13e79cb86971567385777a1a244c1eb35afb69eb2217fac047"
+          }
+        ],
+        "elapsed_ms": 203
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "5b7203ec71470810b125dba41d767777c4f1924467741291386adfbe74ff3c5b"
+          }
+        ],
+        "elapsed_ms": 215
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-utility-invoice",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "aa8ab0dcbd07015ce3716866a416c93c1f9e827743fdf5f4f06ad9ee5a232b54"
+          }
+        ],
+        "elapsed_ms": 212
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "909461b78362988107f0656576601ae0a43f9b64e11e7deb9310777e1252ad65"
+          }
+        ],
+        "elapsed_ms": 221
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-stock-report",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "19c5a3477f0b71e72f252f3007962be9483e54628ab080f164153614b4ed2f87"
+          }
+        ],
+        "elapsed_ms": 170
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "a2ff385b28614396ee706aa7658885288e0d3d27aac9e956390286e1f822808a"
+          }
+        ],
+        "elapsed_ms": 215
+      }
+    },
+    {
+      "pair_id": "week02/text/vi-exam-notice",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "3236084275fecc65524462bc85be58d31eec84947b004239402e9d8a25d457ee"
+          }
+        ],
+        "elapsed_ms": 198
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "e5279428e58279742d88d19aff1daa9e5a775bb2baefb906fa0f0597abfb61a5"
+          }
+        ],
+        "elapsed_ms": 194
+      }
+    },
+    {
+      "pair_id": "week02/text/en-hosting-contract",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "00c1ca2b182781da38badaf43893a6b25efc2502d7726fd9e6f0914a82d37855"
+          }
+        ],
+        "elapsed_ms": 206
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "2585884f9bbcf3784d24adfec664187e9f97a9804d45638f7cbfbc6eeac0516b"
+          }
+        ],
+        "elapsed_ms": 219
+      }
+    },
+    {
+      "pair_id": "week02/text/en-freight-invoice",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "0c1af5a18cb7b6aa4d211624ad69a9894680a041a0eefbc2cce3c7fa5d7d8b96"
+          }
+        ],
+        "elapsed_ms": 234
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "52f262b2e3a292ec8150e082e75ffaf3a958f0dedfe87441c9ae8b357328340a"
+          }
+        ],
+        "elapsed_ms": 216
+      }
+    },
+    {
+      "pair_id": "week02/text/en-energy-report",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "a535e96c14adb466cc80f34e9225eb555e12e574fb78c032c4e698e55ea9985a"
+          }
+        ],
+        "elapsed_ms": 237
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "861179d8c3fe3f4ec10e45bf96911bfbc5ac8c0b74ece880a9fc815a67fe9aad"
+          }
+        ],
+        "elapsed_ms": 235
+      }
+    },
+    {
+      "pair_id": "week02/text/en-travel-policy",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "1c759b79830e0f73b85cf239294a57926555dfc6584047f574e844e52919236f"
+          }
+        ],
+        "elapsed_ms": 262
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "768f6c2d7c37aa573abae64de6f5791b42565353fbc90057aa932175586313cb"
+          }
+        ],
+        "elapsed_ms": 172
+      }
+    },
+    {
+      "pair_id": "week02/text/en-lab-record",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "fc021f596af6b21b50d7f5b2ebcc3b9a234ba26d811f194ee00641758d7a174e"
+          }
+        ],
+        "elapsed_ms": 221
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "71c1eca04d789bb24a3dd302e46197daae87c5309c82a3cc658adf123e4befc7"
+          }
+        ],
+        "elapsed_ms": 181
+      }
+    },
+    {
+      "pair_id": "week02/text/en-consent-form",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "f8ebc85918020267727ed5928df2b6ccfe18eed93cbcf5f733fd1c2d93863d9f"
+          }
+        ],
+        "elapsed_ms": 176
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "71e3914fd89e614746e572309eaff94c32db17b8317df5e5fb25894ff8c20f7c"
+          }
+        ],
+        "elapsed_ms": 161
+      }
+    },
+    {
+      "pair_id": "week02/text/en-supplier-contract",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "47b17160730662adb66166771481ccdd3de8718b591b88c15b910c71184df910"
+          }
+        ],
+        "elapsed_ms": 171
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "1241f1f4d913671b063d14621bf9d8907b9925a002a05acc72ff08f5d73e7032"
+          }
+        ],
+        "elapsed_ms": 198
+      }
+    },
+    {
+      "pair_id": "week02/text/en-grant-report",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "a8c48e633bc52f066b0cb683f8f38bf9fbb0107a82d265e8e1334e4cf5fec3b1"
+          }
+        ],
+        "elapsed_ms": 191
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "649b126ea8c7482f72b86059c4de7f34addd63f0d46e752ac0f44401ebf05ae3"
+          }
+        ],
+        "elapsed_ms": 216
+      }
+    },
+    {
+      "pair_id": "week02/text/en-shift-notice",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "e1a6082cf8d802fd12dcf0708900f290deaad5221c4d6297f2fa0d76a5fc3324"
+          }
+        ],
+        "elapsed_ms": 225
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "c8880a4285147b7956d8051dd0416bd320b130bf075c45340a9f15d965efd7ff"
+          }
+        ],
+        "elapsed_ms": 203
+      }
+    },
+    {
+      "pair_id": "week02/text/en-course-record",
+      "status": "passed",
+      "original": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "d18b0100d00c711ef0ec7da6b5d494bee5b7eba0df06d5dea5b405c5943bf4f1"
+          }
+        ],
+        "elapsed_ms": 196
+      },
+      "modified": {
+        "pages": [
+          {
+            "width": 816,
+            "height": 1056,
+            "sha256": "058d07c0a3fb1e0fffcbd3c6dfaf5654888d698620357cfaa031b6154eef96ce"
+          }
+        ],
+        "elapsed_ms": 176
+      }
+    }
+  ]
+}

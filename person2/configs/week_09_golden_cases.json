@@ -1,0 +1,12 @@
+[
+  {"id": "identical-copy", "corpus": "week03", "pair_id": "week03/unchanged/consent-identical", "types": {}},
+  {"id": "payment-deadline", "corpus": "week03", "pair_id": "week02/text/vi-service-contract", "types": {"text_replacement": 1}},
+  {"id": "combined-text", "corpus": "week03", "pair_id": "week03/multi-text/service-window", "types": {"text_replacement": 1, "text_insertion": 1}},
+  {"id": "added-table-row", "corpus": "week03", "pair_id": "week03/table/invoice-add-line", "types": {"table_cell_added": 4}},
+  {"id": "visual-format", "corpus": "week03", "pair_id": "week02/format/vi-equipment-form", "types": {"run_formatting": 1}},
+  {"id": "media-replacement", "corpus": "week03", "pair_id": "week02/image/vi-water-report", "types": {"image_replacement": 1}},
+  {"id": "image-dimensions", "corpus": "week03", "pair_id": "week03/image/water-image-geometry", "types": {"image_geometry_change": 1}},
+  {"id": "header-edit", "corpus": "week04", "pair_id": "contract-header-reference", "types": {"header_edit": 1}},
+  {"id": "page-margin", "corpus": "week04", "pair_id": "equipment-top-margin", "types": {"section_margin_edit": 1}},
+  {"id": "relationship-alias", "corpus": "week04", "pair_id": "grant-renumber-relationship", "types": {"package_relationship_id_changed": 1}}
+]

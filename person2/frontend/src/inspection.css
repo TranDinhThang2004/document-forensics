@@ -1,0 +1,117 @@
+.casebook,
+.custody {
+  overflow-wrap: anywhere;
+}
+@media screen and (max-width: 800px) {
+  .app-header .header-inner nav {
+    display: flex;
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+    min-height: 40px;
+  }
+  .header-inner .api-status {
+    display: none;
+  }
+}
+.casebook .surface,
+.custody {
+  padding: 22px;
+  margin: 18px 0;
+}
+.casebook h2 {
+  font-size: 1.15rem;
+  margin: 12px 0;
+}
+.case-line {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+}
+.casebook article {
+  padding: 16px 0;
+  border-top: 1px solid var(--line);
+}
+.casebook a,
+.custody a,
+.good {
+  color: var(--teal);
+  font-weight: 600;
+}
+.warn {
+  color: #983b12;
+}
+.casebook input,
+.casebook select {
+  border: 1px solid #a9bdc7;
+  border-radius: 8px;
+  padding: 12px;
+  background: white;
+  max-width: 100%;
+}
+.casebook p,
+.custody p {
+  line-height: 1.55;
+  margin: 8px 0;
+  color: #42596a;
+}
+.case-chip {
+  background: #e3f4f1;
+  padding: 8px 12px;
+  border-radius: 8px;
+  color: var(--teal-dark);
+}
+.case-bar {
+  display: grid;
+  grid-template-columns: 85px 1fr 44px;
+  gap: 18px;
+  align-items: center;
+  margin: 12px 0;
+}
+.case-bar progress {
+  width: 100%;
+  accent-color: var(--teal);
+}
+.case-bar:first-of-type progress {
+  accent-color: #bc553b;
+}
+.case-bar:nth-of-type(2) progress {
+  accent-color: #bc8114;
+}
+.custody summary {
+  margin-top: 12px;
+  cursor: pointer;
+}
+@media screen {
+  .app-header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+  .header-inner {
+    height: auto;
+    min-height: 66px;
+    flex-wrap: wrap;
+    padding-block: 10px;
+  }
+}
+@media print {
+  .workspace.casebook > section.surface {
+    display: block !important;
+    margin: 0;
+    padding: 8px;
+    border: 0;
+    box-shadow: none;
+  }
+  .casebook button,
+  .casebook a,
+  .casebook form,
+  .casebook summary {
+    display: none !important;
+  }
+  .casebook article {
+    break-inside: avoid;
+  }
+}

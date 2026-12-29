@@ -1,0 +1,15 @@
+{
+  "scope": "human_edited_holdout",
+  "status": "unavailable",
+  "pair_count": 0,
+  "target_range": [
+    100,
+    200
+  ],
+  "target_reached": false,
+  "counts_by_language": {},
+  "counts_by_workflow": {},
+  "labeled_impact_events": {},
+  "metrics": null,
+  "metrics_status": "no_adjudicated_inputs"
+}
